@@ -1,0 +1,486 @@
+{
+ "schemaVersion": 1,
+ "source": "archtranslation",
+ "weekly": [
+  {
+   "id": "8276",
+   "slug": "legendary-hero-is-an-academy-honors-student",
+   "title": "Legendary Hero is an Academy Honors Student",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
+   "genres": [
+    "Academy",
+    "Action",
+    "Fantasy",
+    "Harem",
+    "Reincarnation",
+    "School Life"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "12.329",
+   "rawViews": 12329,
+   "period": "weekly"
+  },
+  {
+   "id": "9415",
+   "slug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
+   "title": "Shut Up, Evil Dragon! I Don't Want to Raise a Child With You Anymore",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you.webp?v=1792888108",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Slice Of Life"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 4.5,
+   "views": "6.710",
+   "rawViews": 6710,
+   "period": "weekly"
+  },
+  {
+   "id": "5939",
+   "slug": "lord-of-the-mysteries",
+   "title": "Lord Of The Mysteries",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries.webp?v=1792048078",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Mystery",
+    "Psychological",
+    "Seinen",
+    "Supernatural"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "6.113",
+   "rawViews": 6113,
+   "period": "weekly"
+  },
+  {
+   "id": "4309",
+   "slug": "everyone-was-obsessed-with-me-after-i-became-the-youngest-princess-favourite",
+   "title": "Everyone Was Obsessed with Me After I Became The Youngest Princess Favourite",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/2026/09/youngest_princess_cover.webp?v=1794240886",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Reincarnation",
+    "Romance"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 4.5,
+   "views": "5.544",
+   "rawViews": 5544,
+   "period": "weekly"
+  },
+  {
+   "id": "18246",
+   "slug": "i-got-a-gallery-in-the-wild",
+   "title": "I Got a Gallery in the Wild",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild.webp?v=1796799678",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Supernatural"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "4.988",
+   "rawViews": 4988,
+   "period": "weekly"
+  },
+  {
+   "id": "13372",
+   "slug": "cry-even-better-if-you-beg",
+   "title": "Cry, Even Better If You Beg",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_cry-even-better-if-you-beg.webp?v=1794289660",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Psychological",
+    "Romance"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "4.524",
+   "rawViews": 4524,
+   "period": "weekly"
+  },
+  {
+   "id": "11147",
+   "slug": "became-the-patron-of-villains",
+   "title": "Became the Patron of Villains",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_became-the-patron-of-villains.webp?v=1794849448",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Reincarnation",
+    "Shounen",
+    "Supernatural"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "2.563",
+   "rawViews": 2563,
+   "period": "weekly"
+  },
+  {
+   "id": "12400",
+   "slug": "30-years-have-passed-since-the-prologue",
+   "title": "30 Years Have Passed Since The Prologue",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_30-years-have-passed-since-the-prologue.webp?v=1793852320",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "School Life"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "2.080",
+   "rawViews": 2080,
+   "period": "weekly"
+  },
+  {
+   "id": "17284",
+   "slug": "i-married-the-dragon-i-killed",
+   "title": "I Married the Dragon I Killed",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-married-the-dragon-i-killed.webp?v=1796378938",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Reincarnation",
+    "Romance"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "1.889",
+   "rawViews": 1889,
+   "period": "weekly"
+  },
+  {
+   "id": "12145",
+   "slug": "ending-maker",
+   "title": "Ending Maker",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/2026/11/ending-maker-cover.webp?v=1793744230",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Martial Arts",
+    "Romance",
+    "School Life",
+    "Sci-fi",
+    "Shounen",
+    "Supernatural"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 0,
+   "views": "1.519",
+   "rawViews": 1519,
+   "period": "weekly"
+  },
+  {
+   "id": "5675",
+   "slug": "shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere",
+   "title": "Shujinko-sama no Imouto ni Aisareteiru kedo, Shikkari Yandere",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere.webp?v=1790478694",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "School Life",
+    "Slice Of Life",
+    "Yandere"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "1.418",
+   "rawViews": 1418,
+   "period": "weekly"
+  },
+  {
+   "id": "1903",
+   "slug": "shuu-ni-ichido-kurasumeito-wo-kau-hanashi",
+   "title": "Shuu ni Ichido Kurasumeito wo Kau Hanashi",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shuu-ni-ichido-kurasumeito-wo-kau-hanashi.jpg?v=1781011678",
+   "genres": [
+    "Romance",
+    "Yuri"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "1.292",
+   "rawViews": 1292,
+   "period": "weekly"
+  }
+ ],
+ "monthly": [
+  {
+   "id": "9415",
+   "slug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
+   "title": "Shut Up, Evil Dragon! I Don't Want to Raise a Child With You Anymore",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you.webp?v=1792888108",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Slice Of Life"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 4.5,
+   "views": "39.681",
+   "rawViews": 39681,
+   "period": "monthly"
+  },
+  {
+   "id": "4309",
+   "slug": "everyone-was-obsessed-with-me-after-i-became-the-youngest-princess-favourite",
+   "title": "Everyone Was Obsessed with Me After I Became The Youngest Princess Favourite",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/2026/09/youngest_princess_cover.webp?v=1794240886",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Reincarnation",
+    "Romance"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 4.5,
+   "views": "34.732",
+   "rawViews": 34732,
+   "period": "monthly"
+  },
+  {
+   "id": "5939",
+   "slug": "lord-of-the-mysteries",
+   "title": "Lord Of The Mysteries",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries.webp?v=1792048078",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Isekai",
+    "Mystery",
+    "Psychological",
+    "Seinen",
+    "Supernatural"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "31.074",
+   "rawViews": 31074,
+   "period": "monthly"
+  },
+  {
+   "id": "8276",
+   "slug": "legendary-hero-is-an-academy-honors-student",
+   "title": "Legendary Hero is an Academy Honors Student",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
+   "genres": [
+    "Academy",
+    "Action",
+    "Fantasy",
+    "Harem",
+    "Reincarnation",
+    "School Life"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "21.213",
+   "rawViews": 21213,
+   "period": "monthly"
+  },
+  {
+   "id": "13372",
+   "slug": "cry-even-better-if-you-beg",
+   "title": "Cry, Even Better If You Beg",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_cry-even-better-if-you-beg.webp?v=1794289660",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Psychological",
+    "Romance"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "18.170",
+   "rawViews": 18170,
+   "period": "monthly"
+  },
+  {
+   "id": "18246",
+   "slug": "i-got-a-gallery-in-the-wild",
+   "title": "I Got a Gallery in the Wild",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild.webp?v=1796799678",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Romance",
+    "Supernatural"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "15.948",
+   "rawViews": 15948,
+   "period": "monthly"
+  },
+  {
+   "id": "11147",
+   "slug": "became-the-patron-of-villains",
+   "title": "Became the Patron of Villains",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_became-the-patron-of-villains.webp?v=1794849448",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Harem",
+    "Reincarnation",
+    "Shounen",
+    "Supernatural"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "12.998",
+   "rawViews": 12998,
+   "period": "monthly"
+  },
+  {
+   "id": "12400",
+   "slug": "30-years-have-passed-since-the-prologue",
+   "title": "30 Years Have Passed Since The Prologue",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_30-years-have-passed-since-the-prologue.webp?v=1793852320",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "School Life"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "10.277",
+   "rawViews": 10277,
+   "period": "monthly"
+  },
+  {
+   "id": "1903",
+   "slug": "shuu-ni-ichido-kurasumeito-wo-kau-hanashi",
+   "title": "Shuu ni Ichido Kurasumeito wo Kau Hanashi",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shuu-ni-ichido-kurasumeito-wo-kau-hanashi.jpg?v=1781011678",
+   "genres": [
+    "Romance",
+    "Yuri"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "10.201",
+   "rawViews": 10201,
+   "period": "monthly"
+  },
+  {
+   "id": "17284",
+   "slug": "i-married-the-dragon-i-killed",
+   "title": "I Married the Dragon I Killed",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-married-the-dragon-i-killed.webp?v=1796378938",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Reincarnation",
+    "Romance"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "9.523",
+   "rawViews": 9523,
+   "period": "monthly"
+  },
+  {
+   "id": "7963",
+   "slug": "the-baddest-villainess-is-back",
+   "title": "The Baddest Villainess Is Back",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_the-baddest-villainess-is-back.webp?v=1794849446",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Reincarnation",
+    "Romance",
+    "Villainess Noble Girls"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "8.510",
+   "rawViews": 8510,
+   "period": "monthly"
+  },
+  {
+   "id": "16379",
+   "slug": "this-emperor-commits-marriage-fraud",
+   "title": "This Emperor Commits Marriage Fraud",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_this-emperor-commits-marriage-fraud.webp?v=1795861569",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Historical",
+    "Reincarnation",
+    "Romance",
+    "Slice Of Life"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 4.5,
+   "views": "8.192",
+   "rawViews": 8192,
+   "period": "monthly"
+  }
+ ]
+}

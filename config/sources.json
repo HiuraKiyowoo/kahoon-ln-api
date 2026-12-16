@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "archtranslation",
+      "name": "Archives Novel",
+      "baseUrl": "https://archtranslation.com",
+      "enabled": true,
+      "catalog": "data/catalog.json",
+      "volumesPattern": "data/volumes/{slug}.json",
+      "latest": "data/latest.json",
+      "leaderboard": "data/leaderboard.json",
+      "chapterPage": "https://archtranslation.com/novel/{slug}/chapter/{chapterSlug}",
+      "chapterFetch": "rsc"
+    }
+  ]
+}
