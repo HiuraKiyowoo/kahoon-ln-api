@@ -609,8 +609,8 @@ def main():
     print(f"gabungan: {len(entries)} -> {len(primaries)} novel ({len(dropped)} duplikat dilebur)")
 
     # latest hanya dari novel utama (chapter dari sumber yang dilebur tidak bisa dibuka)
-    dropped_slugs = {d["slug"] for d in dropped}
-    latest = [e for e in arch_latest + lit_latest if e.get("novelSlug") not in dropped_slugs]
+    dropped_keys = {(d["source"], d["slug"]) for d in dropped}
+    latest = [e for e in arch_latest + lit_latest if (e.get("source"), e.get("novelSlug")) not in dropped_keys]
     by_slug = {n["slug"]: n for n in primaries}
     for e in latest:
         n = by_slug.get(e.get("novelSlug"))
