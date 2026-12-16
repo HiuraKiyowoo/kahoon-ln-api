@@ -18,30 +18,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "12.338",
-   "rawViews": 12338,
-   "period": "weekly"
-  },
-  {
-   "id": "9415",
-   "slug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
-   "title": "Shut Up, Evil Dragon! I Don't Want to Raise a Child With You Anymore",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you.webp?v=1792888108",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Isekai",
-    "Romance",
-    "Slice Of Life"
-   ],
-   "isAdult": false,
-   "status": "Ongoing",
-   "rating": 4.5,
-   "views": "6.716",
-   "rawViews": 6716,
+   "views": "14.428",
+   "rawViews": 14428,
    "period": "weekly"
   },
   {
@@ -62,8 +40,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "6.129",
-   "rawViews": 6129,
+   "views": "8.275",
+   "rawViews": 8275,
    "period": "weekly"
   },
   {
@@ -80,8 +58,30 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "5.552",
-   "rawViews": 5552,
+   "views": "7.635",
+   "rawViews": 7635,
+   "period": "weekly"
+  },
+  {
+   "id": "9415",
+   "slug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
+   "title": "Shut Up, Evil Dragon! I Don't Want to Raise a Child With You Anymore",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you.webp?v=1792888108",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Isekai",
+    "Romance",
+    "Slice Of Life"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 4.5,
+   "views": "7.579",
+   "rawViews": 7579,
    "period": "weekly"
   },
   {
@@ -100,8 +100,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "4.993",
-   "rawViews": 4993,
+   "views": "6.095",
+   "rawViews": 6095,
    "period": "weekly"
   },
   {
@@ -119,8 +119,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "4.533",
-   "rawViews": 4533,
+   "views": "5.314",
+   "rawViews": 5314,
    "period": "weekly"
   },
   {
@@ -141,8 +141,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "2.563",
-   "rawViews": 2563,
+   "views": "3.756",
+   "rawViews": 3756,
    "period": "weekly"
   },
   {
@@ -159,8 +159,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "2.081",
-   "rawViews": 2081,
+   "views": "2.523",
+   "rawViews": 2523,
    "period": "weekly"
   },
   {
@@ -179,8 +179,44 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "1.893",
-   "rawViews": 1893,
+   "views": "2.377",
+   "rawViews": 2377,
+   "period": "weekly"
+  },
+  {
+   "id": "5675",
+   "slug": "shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere",
+   "title": "Shujinko-sama no Imouto ni Aisareteiru kedo, Shikkari Yandere",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere.webp?v=1790478694",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "School Life",
+    "Slice Of Life",
+    "Yandere"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "1.836",
+   "rawViews": 1836,
+   "period": "weekly"
+  },
+  {
+   "id": "1903",
+   "slug": "shuu-ni-ichido-kurasumeito-wo-kau-hanashi",
+   "title": "Shuu ni Ichido Kurasumeito wo Kau Hanashi",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shuu-ni-ichido-kurasumeito-wo-kau-hanashi.jpg?v=1781011678",
+   "genres": [
+    "Romance",
+    "Yuri"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "1.761",
+   "rawViews": 1761,
    "period": "weekly"
   },
   {
@@ -203,44 +239,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 0,
-   "views": "1.519",
-   "rawViews": 1519,
-   "period": "weekly"
-  },
-  {
-   "id": "5675",
-   "slug": "shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere",
-   "title": "Shujinko-sama no Imouto ni Aisareteiru kedo, Shikkari Yandere",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere.webp?v=1790478694",
-   "genres": [
-    "Comedy",
-    "Harem",
-    "Romance",
-    "School Life",
-    "Slice Of Life",
-    "Yandere"
-   ],
-   "isAdult": false,
-   "status": "Ongoing",
-   "rating": 5,
-   "views": "1.418",
-   "rawViews": 1418,
-   "period": "weekly"
-  },
-  {
-   "id": "1903",
-   "slug": "shuu-ni-ichido-kurasumeito-wo-kau-hanashi",
-   "title": "Shuu ni Ichido Kurasumeito wo Kau Hanashi",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shuu-ni-ichido-kurasumeito-wo-kau-hanashi.jpg?v=1781011678",
-   "genres": [
-    "Romance",
-    "Yuri"
-   ],
-   "isAdult": false,
-   "status": "Ongoing",
-   "rating": 5,
-   "views": "1.297",
-   "rawViews": 1297,
+   "views": "1.747",
+   "rawViews": 1747,
    "period": "weekly"
   }
  ],
@@ -263,8 +263,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "39.687",
-   "rawViews": 39687,
+   "views": "40.550",
+   "rawViews": 40550,
    "period": "monthly"
   },
   {
@@ -281,8 +281,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "34.740",
-   "rawViews": 34740,
+   "views": "36.823",
+   "rawViews": 36823,
    "period": "monthly"
   },
   {
@@ -303,8 +303,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "31.090",
-   "rawViews": 31090,
+   "views": "33.236",
+   "rawViews": 33236,
    "period": "monthly"
   },
   {
@@ -323,8 +323,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "21.222",
-   "rawViews": 21222,
+   "views": "23.312",
+   "rawViews": 23312,
    "period": "monthly"
   },
   {
@@ -342,8 +342,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "18.179",
-   "rawViews": 18179,
+   "views": "18.960",
+   "rawViews": 18960,
    "period": "monthly"
   },
   {
@@ -362,8 +362,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "15.953",
-   "rawViews": 15953,
+   "views": "17.055",
+   "rawViews": 17055,
    "period": "monthly"
   },
   {
@@ -384,8 +384,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "12.998",
-   "rawViews": 12998,
+   "views": "14.191",
+   "rawViews": 14191,
    "period": "monthly"
   },
   {
@@ -402,8 +402,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "10.278",
-   "rawViews": 10278,
+   "views": "10.720",
+   "rawViews": 10720,
    "period": "monthly"
   },
   {
@@ -418,8 +418,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "10.206",
-   "rawViews": 10206,
+   "views": "10.670",
+   "rawViews": 10670,
    "period": "monthly"
   },
   {
@@ -438,8 +438,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "9.527",
-   "rawViews": 9527,
+   "views": "10.011",
+   "rawViews": 10011,
    "period": "monthly"
   },
   {
@@ -457,8 +457,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "8.510",
-   "rawViews": 8510,
+   "views": "8.607",
+   "rawViews": 8607,
    "period": "monthly"
   },
   {
@@ -478,8 +478,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "8.193",
-   "rawViews": 8193,
+   "views": "8.439",
+   "rawViews": 8439,
    "period": "monthly"
   }
  ]
