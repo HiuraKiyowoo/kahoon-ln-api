@@ -1,6 +1,5 @@
 {
  "schemaVersion": 1,
- "source": "archtranslation",
  "weekly": [
   {
    "id": "8276",
@@ -18,8 +17,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "14.428",
-   "rawViews": 14428,
+   "views": "14.785",
+   "rawViews": 14785,
    "period": "weekly"
   },
   {
@@ -40,8 +39,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "8.275",
-   "rawViews": 8275,
+   "views": "8.472",
+   "rawViews": 8472,
    "period": "weekly"
   },
   {
@@ -58,8 +57,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "7.635",
-   "rawViews": 7635,
+   "views": "7.905",
+   "rawViews": 7905,
    "period": "weekly"
   },
   {
@@ -80,8 +79,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "7.579",
-   "rawViews": 7579,
+   "views": "7.859",
+   "rawViews": 7859,
    "period": "weekly"
   },
   {
@@ -100,8 +99,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "6.095",
-   "rawViews": 6095,
+   "views": "6.160",
+   "rawViews": 6160,
    "period": "weekly"
   },
   {
@@ -119,8 +118,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "5.314",
-   "rawViews": 5314,
+   "views": "5.492",
+   "rawViews": 5492,
    "period": "weekly"
   },
   {
@@ -141,8 +140,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "3.756",
-   "rawViews": 3756,
+   "views": "3.817",
+   "rawViews": 3817,
    "period": "weekly"
   },
   {
@@ -159,8 +158,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "2.523",
-   "rawViews": 2523,
+   "views": "2.601",
+   "rawViews": 2601,
    "period": "weekly"
   },
   {
@@ -179,8 +178,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "2.377",
-   "rawViews": 2377,
+   "views": "2.439",
+   "rawViews": 2439,
    "period": "weekly"
   },
   {
@@ -199,8 +198,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "1.836",
-   "rawViews": 1836,
+   "views": "1.916",
+   "rawViews": 1916,
    "period": "weekly"
   },
   {
@@ -215,8 +214,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "1.761",
-   "rawViews": 1761,
+   "views": "1.817",
+   "rawViews": 1817,
    "period": "weekly"
   },
   {
@@ -239,8 +238,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 0,
-   "views": "1.747",
-   "rawViews": 1747,
+   "views": "1.778",
+   "rawViews": 1778,
    "period": "weekly"
   }
  ],
@@ -263,8 +262,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "40.550",
-   "rawViews": 40550,
+   "views": "40.830",
+   "rawViews": 40830,
    "period": "monthly"
   },
   {
@@ -281,8 +280,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "36.823",
-   "rawViews": 36823,
+   "views": "37.093",
+   "rawViews": 37093,
    "period": "monthly"
   },
   {
@@ -303,8 +302,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "33.236",
-   "rawViews": 33236,
+   "views": "33.433",
+   "rawViews": 33433,
    "period": "monthly"
   },
   {
@@ -323,8 +322,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "23.312",
-   "rawViews": 23312,
+   "views": "23.669",
+   "rawViews": 23669,
    "period": "monthly"
   },
   {
@@ -342,8 +341,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "18.960",
-   "rawViews": 18960,
+   "views": "19.138",
+   "rawViews": 19138,
    "period": "monthly"
   },
   {
@@ -362,8 +361,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "17.055",
-   "rawViews": 17055,
+   "views": "17.120",
+   "rawViews": 17120,
    "period": "monthly"
   },
   {
@@ -384,8 +383,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "14.191",
-   "rawViews": 14191,
+   "views": "14.252",
+   "rawViews": 14252,
    "period": "monthly"
   },
   {
@@ -402,8 +401,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "10.720",
-   "rawViews": 10720,
+   "views": "10.798",
+   "rawViews": 10798,
    "period": "monthly"
   },
   {
@@ -418,8 +417,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "10.670",
-   "rawViews": 10670,
+   "views": "10.726",
+   "rawViews": 10726,
    "period": "monthly"
   },
   {
@@ -438,8 +437,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "10.011",
-   "rawViews": 10011,
+   "views": "10.073",
+   "rawViews": 10073,
    "period": "monthly"
   },
   {
@@ -457,8 +456,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "8.607",
-   "rawViews": 8607,
+   "views": "8.620",
+   "rawViews": 8620,
    "period": "monthly"
   },
   {
@@ -478,8 +477,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "8.439",
-   "rawViews": 8439,
+   "views": "8.483",
+   "rawViews": 8483,
    "period": "monthly"
   }
  ]

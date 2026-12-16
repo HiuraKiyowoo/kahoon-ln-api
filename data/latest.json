@@ -1,6 +1,5 @@
 {
- "schemaVersion": 1,
- "source": "archtranslation",
+ "schemaVersion": 2,
  "updates": [
   {
    "novelSlug": "iinzauke-ga-dekita-to-omottara-sono-iinazuke-ga-gakkou-de-yuumei-na-akuyaku-reijou-dattan-dakedo-dousureba-ii",
@@ -8,7 +7,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_iinzauke-ga-dekita-to-omottara-sono-iinazuke-ga-gakkou-de-yuumei-na-akuyaku-reijou-dattan-dakedo-dousureba-ii-768x1097.webp?v=1796535573",
    "chapterSlug": "bab-5-terdengar-suara-jatuh-cinta",
    "chapterTitle": "Bab 5: Terdengar Suara Jatuh Cinta.",
-   "releasedAtRaw": "2026-12-16T11:48:24Z"
+   "releasedAtRaw": "2026-12-16T11:48:24Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "iinzauke-ga-dekita-to-omottara-sono-iinazuke-ga-gakkou-de-yuumei-na-akuyaku-reijou-dattan-dakedo-dousureba-ii",
@@ -16,7 +16,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_iinzauke-ga-dekita-to-omottara-sono-iinazuke-ga-gakkou-de-yuumei-na-akuyaku-reijou-dattan-dakedo-dousureba-ii-768x1097.webp?v=1796535573",
    "chapterSlug": "bab-4-5-interlude-monolog-kawakita-mizuho",
    "chapterTitle": "Bab 4.5: Interlude / Monolog Kawakita Mizuho",
-   "releasedAtRaw": "2026-12-16T11:46:27Z"
+   "releasedAtRaw": "2026-12-16T11:46:27Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "iinzauke-ga-dekita-to-omottara-sono-iinazuke-ga-gakkou-de-yuumei-na-akuyaku-reijou-dattan-dakedo-dousureba-ii",
@@ -24,7 +25,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_iinzauke-ga-dekita-to-omottara-sono-iinazuke-ga-gakkou-de-yuumei-na-akuyaku-reijou-dattan-dakedo-dousureba-ii-768x1097.webp?v=1796535573",
    "chapterSlug": "bab-4-hal-yang-bisa-kulakukan-demi-mizuho",
    "chapterTitle": "Bab 4: Hal yang Bisa Kulakukan Demi Mizuho",
-   "releasedAtRaw": "2026-12-16T11:44:36Z"
+   "releasedAtRaw": "2026-12-16T11:44:36Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -32,7 +34,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1016-kabar-dari-numinous-episcopate",
    "chapterTitle": "Bab 1016: KABAR DARI NUMINOUS EPISCOPATE",
-   "releasedAtRaw": "2026-12-16T07:25:54Z"
+   "releasedAtRaw": "2026-12-16T07:25:54Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -40,7 +43,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1015-derap-langkah-perang",
    "chapterTitle": "Bab 1015: DERAP LANGKAH PERANG",
-   "releasedAtRaw": "2026-12-16T07:25:54Z"
+   "releasedAtRaw": "2026-12-16T07:25:54Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -48,7 +52,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1014-kelompok-yang-terus-bertumbuh",
    "chapterTitle": "Bab 1014: KELOMPOK YANG TERUS BERTUMBUH",
-   "releasedAtRaw": "2026-12-16T07:25:53Z"
+   "releasedAtRaw": "2026-12-16T07:25:53Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -56,7 +61,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1013-pertumbuhan-masing-masing",
    "chapterTitle": "Bab 1013: PERTUMBUHAN MASING-MASING",
-   "releasedAtRaw": "2026-12-16T07:25:52Z"
+   "releasedAtRaw": "2026-12-16T07:25:52Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -64,7 +70,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1012-hari-pertama-bulan-september",
    "chapterTitle": "Bab 1012: HARI PERTAMA BULAN SEPTEMBER",
-   "releasedAtRaw": "2026-12-16T07:25:52Z"
+   "releasedAtRaw": "2026-12-16T07:25:52Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -72,7 +79,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1011-peringatan-lain-dari-roselle",
    "chapterTitle": "Bab 1011: PERINGATAN LAIN DARI ROSELLE",
-   "releasedAtRaw": "2026-12-16T07:25:51Z"
+   "releasedAtRaw": "2026-12-16T07:25:51Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -80,7 +88,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1010-biaya-konsultasi",
    "chapterTitle": "Bab 1010: BIAYA KONSULTASI",
-   "releasedAtRaw": "2026-12-16T07:25:51Z"
+   "releasedAtRaw": "2026-12-16T07:25:51Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -88,7 +97,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1009-bayaran-selalu-dituntut-atas-setiap-anugerah",
    "chapterTitle": "Bab 1009: BAYARAN SELALU DITUNTUT ATAS SETIAP ANUGERAH",
-   "releasedAtRaw": "2026-12-16T07:25:50Z"
+   "releasedAtRaw": "2026-12-16T07:25:50Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -96,7 +106,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1008-pembagian",
    "chapterTitle": "Bab 1008: PEMBAGIAN",
-   "releasedAtRaw": "2026-12-16T07:25:49Z"
+   "releasedAtRaw": "2026-12-16T07:25:49Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -104,7 +115,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1007-membereskan-dampak-sisa",
    "chapterTitle": "Bab 1007: MEMBERESKAN DAMPAK SISA",
-   "releasedAtRaw": "2026-12-16T07:25:47Z"
+   "releasedAtRaw": "2026-12-16T07:25:47Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -112,7 +124,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-10-bagaimana-caranya-agar-kamu-memaafkanku",
    "chapterTitle": "Chapter 10: Bagaimana Caranya Agar Kamu Memaafkanku?",
-   "releasedAtRaw": "2026-12-15T23:30:21Z"
+   "releasedAtRaw": "2026-12-15T23:30:21Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -120,7 +133,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-9-mabuknya-sudah-hilang",
    "chapterTitle": "Chapter 9: Mabuknya Sudah Hilang?",
-   "releasedAtRaw": "2026-12-15T23:30:21Z"
+   "releasedAtRaw": "2026-12-15T23:30:21Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -128,7 +142,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-8-aku-mungkin-tidak-bisa-pulang-sendiri",
    "chapterTitle": "Chapter 8: Aku Mungkin Tidak Bisa Pulang Sendiri",
-   "releasedAtRaw": "2026-12-15T23:30:20Z"
+   "releasedAtRaw": "2026-12-15T23:30:20Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -136,7 +151,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-7-mau-coba-berhubungan-seks-denganku",
    "chapterTitle": "Chapter 7: Mau Coba Berhubungan Seks Denganku?",
-   "releasedAtRaw": "2026-12-15T23:30:20Z"
+   "releasedAtRaw": "2026-12-15T23:30:20Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -144,7 +160,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-6-yakin-tidak-mau-menolak",
    "chapterTitle": "Chapter 6: Yakin Tidak Mau Menolak?",
-   "releasedAtRaw": "2026-12-15T23:30:19Z"
+   "releasedAtRaw": "2026-12-15T23:30:19Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "behind-the-lenses",
@@ -152,7 +169,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_behind-the-lenses-768x1152.webp?v=1792147232",
    "chapterSlug": "bab-58-daftar-nama-di-papan-pengumuman-kue-stroberi-di-ruang-arsip-dan-dua-peta-masa-depan",
    "chapterTitle": "Bab 58: Daftar Nama di Papan Pengumuman, Kue Stroberi di Ruang Arsip, dan Dua Peta Masa Depan",
-   "releasedAtRaw": "2026-12-15T21:12:36Z"
+   "releasedAtRaw": "2026-12-15T21:12:36Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "behind-the-lenses",
@@ -160,7 +178,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_behind-the-lenses-768x1152.webp?v=1792147232",
    "chapterSlug": "bab-57-gerbang-batu-upper-academy-kertas-ujian-dan-sangkalan-yang-terlalu-cepat",
    "chapterTitle": "Bab 57: Gerbang Batu Upper Academy, Kertas Ujian, dan Sangkalan yang Terlalu Cepat",
-   "releasedAtRaw": "2026-12-15T21:12:22Z"
+   "releasedAtRaw": "2026-12-15T21:12:22Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "behind-the-lenses",
@@ -168,151 +187,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_behind-the-lenses-768x1152.webp?v=1792147232",
    "chapterSlug": "bab-56-syal-abu-abu-di-ruang-kepala-akademi-badai-di-malam-salju-pertama-dan-rahasia-yang-terbongkar",
    "chapterTitle": "Bab 56: Syal Abu-Abu di Ruang Kepala Akademi, Badai di Malam Salju Pertama, dan Rahasia yang Terbongkar",
-   "releasedAtRaw": "2026-12-15T21:12:07Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-cerpen-bonus",
-   "chapterTitle": "Cerpen Bonus E-Book: Kronik Hitam Pekat",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-kata-penutup",
-   "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-epilog",
-   "chapterTitle": "Epilog",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-bab-4",
-   "chapterTitle": "Bab 4: Perasaan",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-bab-3",
-   "chapterTitle": "Bab 3: Tinggal Bertiga",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-bab-2",
-   "chapterTitle": "Bab 2: Pertempuran di Atas Air",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-bab-1",
-   "chapterTitle": "Bab 1: Menghindar karena Suka",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-prolog",
-   "chapterTitle": "Prolog",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v6-ilustrasi",
-   "chapterTitle": "Ilustrasi",
-   "releasedAtRaw": "2026-12-15T13:44:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-cerpen-bonus",
-   "chapterTitle": "Cerpen Bonus E-Book: Kencan Para Adik Perempuan",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-kata-penutup",
-   "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-epilog",
-   "chapterTitle": "Epilog",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-bab-4",
-   "chapterTitle": "Bab 4: Perang",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-bab-3",
-   "chapterTitle": "Bab 3: Suara",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-bab-2",
-   "chapterTitle": "Bab 2: Pacar (Sementara)",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-bab-1",
-   "chapterTitle": "Bab 1: Rumor",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-prolog",
-   "chapterTitle": "Prolog",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v5-ilustrasi",
-   "chapterTitle": "Ilustrasi",
-   "releasedAtRaw": "2026-12-15T13:17:16Z"
+   "releasedAtRaw": "2026-12-15T21:12:07Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -320,7 +196,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1000-pembukaan",
    "chapterTitle": "Bab 1000: PEMBUKAAN",
-   "releasedAtRaw": "2026-12-15T12:26:32Z"
+   "releasedAtRaw": "2026-12-15T12:26:32Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -328,7 +205,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1006-klimaks-dan-akhir",
    "chapterTitle": "Bab 1006: KLIMAKS DAN AKHIR",
-   "releasedAtRaw": "2026-12-15T12:26:12Z"
+   "releasedAtRaw": "2026-12-15T12:26:12Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -336,7 +214,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1005-gerakan-keempat",
    "chapterTitle": "Bab 1005: GERAKAN KEEMPAT",
-   "releasedAtRaw": "2026-12-15T12:26:08Z"
+   "releasedAtRaw": "2026-12-15T12:26:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -344,7 +223,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1004-gerakan-ketiga",
    "chapterTitle": "Bab 1004: GERAKAN KETIGA",
-   "releasedAtRaw": "2026-12-15T12:26:07Z"
+   "releasedAtRaw": "2026-12-15T12:26:07Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -352,7 +232,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1003-ritornello",
    "chapterTitle": "Bab 1003: RITORNELLO",
-   "releasedAtRaw": "2026-12-15T12:26:06Z"
+   "releasedAtRaw": "2026-12-15T12:26:06Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -360,7 +241,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1002-gerakan-kedua",
    "chapterTitle": "Bab 1002: GERAKAN KEDUA",
-   "releasedAtRaw": "2026-12-15T12:26:05Z"
+   "releasedAtRaw": "2026-12-15T12:26:05Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -368,7 +250,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-1001-gerakan-pertama",
    "chapterTitle": "Bab 1001: GERAKAN PERTAMA",
-   "releasedAtRaw": "2026-12-15T12:26:02Z"
+   "releasedAtRaw": "2026-12-15T12:26:02Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -376,7 +259,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-999-hasutan",
    "chapterTitle": "Bab 999: HASUTAN",
-   "releasedAtRaw": "2026-12-15T12:26:02Z"
+   "releasedAtRaw": "2026-12-15T12:26:02Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -384,7 +268,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-998-menjalin-hubungan",
    "chapterTitle": "Bab 998: MENJALIN HUBUNGAN",
-   "releasedAtRaw": "2026-12-15T12:26:01Z"
+   "releasedAtRaw": "2026-12-15T12:26:01Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -392,7 +277,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-997-dewa-judi-dwayne",
    "chapterTitle": "Bab 997: “DEWA JUDI” DWAYNE",
-   "releasedAtRaw": "2026-12-15T12:25:59Z"
+   "releasedAtRaw": "2026-12-15T12:25:59Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
@@ -400,7 +286,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you-768x960.webp?v=1792888108",
    "chapterSlug": "v10-bab-37-peliharaan-dewa-kebijaksanaan",
    "chapterTitle": "Bab 37: Peliharaan… Dewa Kebijaksanaan",
-   "releasedAtRaw": "2026-12-15T10:55:46Z"
+   "releasedAtRaw": "2026-12-15T10:55:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
@@ -408,7 +295,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you-768x960.webp?v=1792888108",
    "chapterSlug": "v10-bab-36-siapa-kau-sebenarnya",
    "chapterTitle": "Bab 36: Siapa Kau Sebenarnya?",
-   "releasedAtRaw": "2026-12-15T10:55:46Z"
+   "releasedAtRaw": "2026-12-15T10:55:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
@@ -416,7 +304,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you-768x960.webp?v=1792888108",
    "chapterSlug": "v10-bab-35-ingatan-yang-kacau-balau",
    "chapterTitle": "Bab 35: Ingatan yang Kacau Balau",
-   "releasedAtRaw": "2026-12-15T10:55:46Z"
+   "releasedAtRaw": "2026-12-15T10:55:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
@@ -424,7 +313,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you-768x960.webp?v=1792888108",
    "chapterSlug": "v10-bab-34-keputusan-akhir-ada-di-tangan-aurora",
    "chapterTitle": "Bab 34: Keputusan Akhir Ada di Tangan Aurora",
-   "releasedAtRaw": "2026-12-15T10:55:46Z"
+   "releasedAtRaw": "2026-12-15T10:55:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
@@ -432,7 +322,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you-768x960.webp?v=1792888108",
    "chapterSlug": "v10-bab-33-tetap-mengambil-jasa-diam-diam",
    "chapterTitle": "Bab 33: Tetap Mengambil Jasa Diam-Diam",
-   "releasedAtRaw": "2026-12-15T10:55:46Z"
+   "releasedAtRaw": "2026-12-15T10:55:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
@@ -440,7 +331,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you-768x960.webp?v=1792888108",
    "chapterSlug": "v10-bab-32-merebut-kembali-takhta",
    "chapterTitle": "Bab 32: Merebut Kembali Takhta",
-   "releasedAtRaw": "2026-12-15T10:55:46Z"
+   "releasedAtRaw": "2026-12-15T10:55:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you",
@@ -448,7 +340,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shut-up-malevolent-dragon-i-dont-want-to-have-any-more-children-with-you-768x960.webp?v=1792888108",
    "chapterSlug": "v10-bab-31-ratu-naga-perak-pertama",
    "chapterTitle": "Bab 31: Ratu Naga Perak Pertama",
-   "releasedAtRaw": "2026-12-15T10:55:46Z"
+   "releasedAtRaw": "2026-12-15T10:55:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -456,7 +349,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-95-cahaya-bintang",
    "chapterTitle": "Bab 95: Cahaya Bintang",
-   "releasedAtRaw": "2026-12-15T08:54:26Z"
+   "releasedAtRaw": "2026-12-15T08:54:26Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -464,7 +358,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-94-pertempuran-di-kedalaman",
    "chapterTitle": "Bab 94: Pertempuran di Kedalaman",
-   "releasedAtRaw": "2026-12-15T08:54:26Z"
+   "releasedAtRaw": "2026-12-15T08:54:26Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -472,7 +367,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-93-air-hitam",
    "chapterTitle": "Bab 93: Air Hitam",
-   "releasedAtRaw": "2026-12-15T08:54:23Z"
+   "releasedAtRaw": "2026-12-15T08:54:23Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -480,7 +376,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-92-perjalanan-menembus-malam",
    "chapterTitle": "Bab 92: Perjalanan Menembus Malam",
-   "releasedAtRaw": "2026-12-15T08:54:18Z"
+   "releasedAtRaw": "2026-12-15T08:54:18Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -488,7 +385,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-91-pelarian-malam",
    "chapterTitle": "Bab 91: Pelarian Malam",
-   "releasedAtRaw": "2026-12-15T08:54:17Z"
+   "releasedAtRaw": "2026-12-15T08:54:17Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -496,7 +394,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-90-malam-tiba",
    "chapterTitle": "Bab 90: Malam Tiba",
-   "releasedAtRaw": "2026-12-15T08:54:16Z"
+   "releasedAtRaw": "2026-12-15T08:54:16Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -504,7 +403,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-89-tulang-belulang-iblis",
    "chapterTitle": "Bab 89: Tulang-Belulang Iblis",
-   "releasedAtRaw": "2026-12-15T08:54:16Z"
+   "releasedAtRaw": "2026-12-15T08:54:16Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -512,7 +412,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-88-pembuat-perahu",
    "chapterTitle": "Bab 88: Pembuat Perahu",
-   "releasedAtRaw": "2026-12-15T08:54:15Z"
+   "releasedAtRaw": "2026-12-15T08:54:15Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -520,7 +421,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-87-rencana-pelarian",
    "chapterTitle": "Bab 87: Rencana Pelarian",
-   "releasedAtRaw": "2026-12-15T08:54:14Z"
+   "releasedAtRaw": "2026-12-15T08:54:14Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -528,7 +430,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-86-petunjuk-terakhir",
    "chapterTitle": "Bab 86: Petunjuk Terakhir",
-   "releasedAtRaw": "2026-12-15T08:54:13Z"
+   "releasedAtRaw": "2026-12-15T08:54:13Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -536,7 +439,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-85-selangkah-demi-selangkah",
    "chapterTitle": "Bab 85: Selangkah demi Selangkah",
-   "releasedAtRaw": "2026-12-15T08:54:13Z"
+   "releasedAtRaw": "2026-12-15T08:54:13Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -544,7 +448,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-84-benih-hitam",
    "chapterTitle": "Bab 84: Benih Hitam",
-   "releasedAtRaw": "2026-12-15T08:54:12Z"
+   "releasedAtRaw": "2026-12-15T08:54:12Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -552,7 +457,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-83-lima",
    "chapterTitle": "Bab 83: Lima",
-   "releasedAtRaw": "2026-12-15T08:54:11Z"
+   "releasedAtRaw": "2026-12-15T08:54:11Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -560,7 +466,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-82-ketakutan-terhadap-hal-yang-tak-dikenal",
    "chapterTitle": "Bab 82: Ketakutan terhadap Hal yang Tak Dikenal",
-   "releasedAtRaw": "2026-12-15T08:54:11Z"
+   "releasedAtRaw": "2026-12-15T08:54:11Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -568,7 +475,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-81-mata-sang-weaver",
    "chapterTitle": "Bab 81: Mata Sang Weaver",
-   "releasedAtRaw": "2026-12-15T08:54:10Z"
+   "releasedAtRaw": "2026-12-15T08:54:10Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -576,7 +484,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-80-semangat-eksplorasi",
    "chapterTitle": "Bab 80: Semangat Eksplorasi",
-   "releasedAtRaw": "2026-12-15T08:54:08Z"
+   "releasedAtRaw": "2026-12-15T08:54:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -584,7 +493,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-79-putaran-takdir",
    "chapterTitle": "Bab 79: Putaran Takdir",
-   "releasedAtRaw": "2026-12-15T08:54:07Z"
+   "releasedAtRaw": "2026-12-15T08:54:07Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -592,7 +502,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-78-kebahagiaan-palsu",
    "chapterTitle": "Bab 78: Kebahagiaan Palsu",
-   "releasedAtRaw": "2026-12-15T08:54:07Z"
+   "releasedAtRaw": "2026-12-15T08:54:07Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -600,7 +511,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-77-terpesona",
    "chapterTitle": "Bab 77: Terpesona",
-   "releasedAtRaw": "2026-12-15T08:54:06Z"
+   "releasedAtRaw": "2026-12-15T08:54:06Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -608,7 +520,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-76-jurang-tak-berdasar",
    "chapterTitle": "Bab 76: Jurang Tak Berdasar",
-   "releasedAtRaw": "2026-12-15T08:54:05Z"
+   "releasedAtRaw": "2026-12-15T08:54:05Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -616,7 +529,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-75-mimpi-yang-terkoyak",
    "chapterTitle": "Bab 75: Mimpi yang Terkoyak",
-   "releasedAtRaw": "2026-12-15T08:54:04Z"
+   "releasedAtRaw": "2026-12-15T08:54:04Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -624,7 +538,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-74-midnight-shard",
    "chapterTitle": "Bab 74: Midnight Shard",
-   "releasedAtRaw": "2026-12-15T08:54:03Z"
+   "releasedAtRaw": "2026-12-15T08:54:03Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -632,7 +547,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-73-lingkaran-kematian",
    "chapterTitle": "Bab 73: Lingkaran Kematian",
-   "releasedAtRaw": "2026-12-15T08:54:03Z"
+   "releasedAtRaw": "2026-12-15T08:54:03Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -640,7 +556,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-72-pembantai-iblis",
    "chapterTitle": "Bab 72: Pembantai Iblis",
-   "releasedAtRaw": "2026-12-15T08:54:02Z"
+   "releasedAtRaw": "2026-12-15T08:54:02Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -648,7 +565,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-71-satu-kesalahan-kecil",
    "chapterTitle": "Bab 71: Satu Kesalahan Kecil",
-   "releasedAtRaw": "2026-12-15T08:54:01Z"
+   "releasedAtRaw": "2026-12-15T08:54:01Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -656,7 +574,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-70-penghakiman-pedang",
    "chapterTitle": "Bab 70: Penghakiman Pedang",
-   "releasedAtRaw": "2026-12-15T08:54:00Z"
+   "releasedAtRaw": "2026-12-15T08:54:00Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -664,7 +583,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-69-tamu-dari-kedalaman",
    "chapterTitle": "Bab 69: Tamu dari Kedalaman",
-   "releasedAtRaw": "2026-12-15T08:54:00Z"
+   "releasedAtRaw": "2026-12-15T08:54:00Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -672,7 +592,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-68-suar-kematian",
    "chapterTitle": "Bab 68: Suar Kematian",
-   "releasedAtRaw": "2026-12-15T08:53:59Z"
+   "releasedAtRaw": "2026-12-15T08:53:59Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -680,7 +601,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-67-berpacu-melawan-waktu",
    "chapterTitle": "Bab 67: Berpacu Melawan Waktu",
-   "releasedAtRaw": "2026-12-15T08:53:58Z"
+   "releasedAtRaw": "2026-12-15T08:53:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -688,7 +610,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-66-pertama-dari-rencana",
    "chapterTitle": "Bab 66: Pertama dari Rencana",
-   "releasedAtRaw": "2026-12-15T08:53:58Z"
+   "releasedAtRaw": "2026-12-15T08:53:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -696,7 +619,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-65-pelita-di-tengah-kegelapan",
    "chapterTitle": "Bab 65: Pelita di Tengah Kegelapan",
-   "releasedAtRaw": "2026-12-15T08:53:56Z"
+   "releasedAtRaw": "2026-12-15T08:53:56Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -704,7 +628,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-64-dikejar-setan",
    "chapterTitle": "Bab 64: Dikejar Setan",
-   "releasedAtRaw": "2026-12-15T08:53:56Z"
+   "releasedAtRaw": "2026-12-15T08:53:56Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -712,7 +637,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-63-penguasa-abu",
    "chapterTitle": "Bab 63: Penguasa Abu",
-   "releasedAtRaw": "2026-12-15T08:53:55Z"
+   "releasedAtRaw": "2026-12-15T08:53:55Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -720,7 +646,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-62-petak-umpet",
    "chapterTitle": "Bab 62: Petak Umpet",
-   "releasedAtRaw": "2026-12-15T08:53:54Z"
+   "releasedAtRaw": "2026-12-15T08:53:54Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -728,7 +655,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-61-lautan-abu",
    "chapterTitle": "Bab 61: Lautan Abu",
-   "releasedAtRaw": "2026-12-15T08:53:53Z"
+   "releasedAtRaw": "2026-12-15T08:53:53Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -736,7 +664,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-60-bone-ridge",
    "chapterTitle": "Bab 60: Bone Ridge",
-   "releasedAtRaw": "2026-12-15T08:53:53Z"
+   "releasedAtRaw": "2026-12-15T08:53:53Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -744,7 +673,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-59-bayangan-menara-merah-tua",
    "chapterTitle": "Bab 59: Bayangan Menara Merah Tua",
-   "releasedAtRaw": "2026-12-15T08:53:51Z"
+   "releasedAtRaw": "2026-12-15T08:53:51Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -752,7 +682,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-58-kelangsungan-hidup-bagi-yang-terkuat",
    "chapterTitle": "Bab 58: Kelangsungan Hidup bagi yang Terkuat",
-   "releasedAtRaw": "2026-12-15T08:53:51Z"
+   "releasedAtRaw": "2026-12-15T08:53:51Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -760,7 +691,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-57-penggunaan-senjata",
    "chapterTitle": "Bab 57: Penggunaan Senjata",
-   "releasedAtRaw": "2026-12-15T08:53:50Z"
+   "releasedAtRaw": "2026-12-15T08:53:50Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -768,7 +700,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-56-hal-terberat-di-dunia",
    "chapterTitle": "Bab 56: Hal Terberat di Dunia",
-   "releasedAtRaw": "2026-12-15T08:53:49Z"
+   "releasedAtRaw": "2026-12-15T08:53:49Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -776,7 +709,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-55-orang-yang-beruntung",
    "chapterTitle": "Bab 55: Orang yang Beruntung",
-   "releasedAtRaw": "2026-12-15T08:53:48Z"
+   "releasedAtRaw": "2026-12-15T08:53:48Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -784,7 +718,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-54-rampasan-perang",
    "chapterTitle": "Bab 54: Rampasan Perang",
-   "releasedAtRaw": "2026-12-15T08:53:47Z"
+   "releasedAtRaw": "2026-12-15T08:53:47Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -792,7 +727,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-53-api-abadi",
    "chapterTitle": "Bab 53: Api Abadi",
-   "releasedAtRaw": "2026-12-15T08:53:46Z"
+   "releasedAtRaw": "2026-12-15T08:53:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -800,7 +736,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-52-kejernihan",
    "chapterTitle": "Bab 52: Kejernihan",
-   "releasedAtRaw": "2026-12-15T08:53:46Z"
+   "releasedAtRaw": "2026-12-15T08:53:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -808,7 +745,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-51-carapace-centurion",
    "chapterTitle": "Bab 51: Carapace Centurion",
-   "releasedAtRaw": "2026-12-15T08:53:45Z"
+   "releasedAtRaw": "2026-12-15T08:53:45Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -816,7 +754,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-50-jebakan-maut",
    "chapterTitle": "Bab 50: Jebakan Maut",
-   "releasedAtRaw": "2026-12-15T08:53:44Z"
+   "releasedAtRaw": "2026-12-15T08:53:44Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -824,7 +763,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-49-elemen-alami",
    "chapterTitle": "Bab 49: Elemen Alami",
-   "releasedAtRaw": "2026-12-15T08:53:43Z"
+   "releasedAtRaw": "2026-12-15T08:53:43Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -832,7 +772,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-48-badai",
    "chapterTitle": "Bab 48: Badai",
-   "releasedAtRaw": "2026-12-15T08:53:43Z"
+   "releasedAtRaw": "2026-12-15T08:53:43Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -840,7 +781,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-47-echo",
    "chapterTitle": "Bab 47: Echo",
-   "releasedAtRaw": "2026-12-15T08:53:42Z"
+   "releasedAtRaw": "2026-12-15T08:53:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -848,7 +790,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-46-pengalaman",
    "chapterTitle": "Bab 46: Pengalaman",
-   "releasedAtRaw": "2026-12-15T08:53:41Z"
+   "releasedAtRaw": "2026-12-15T08:53:41Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -856,7 +799,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-45-suara-tawa",
    "chapterTitle": "Bab 45: Suara Tawa",
-   "releasedAtRaw": "2026-12-15T08:53:41Z"
+   "releasedAtRaw": "2026-12-15T08:53:41Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -864,7 +808,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-44-mimpi-cassie",
    "chapterTitle": "Bab 44: Mimpi Cassie",
-   "releasedAtRaw": "2026-12-15T08:53:40Z"
+   "releasedAtRaw": "2026-12-15T08:53:40Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -872,7 +817,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-43-pengulangan",
    "chapterTitle": "Bab 43: Pengulangan",
-   "releasedAtRaw": "2026-12-15T08:53:38Z"
+   "releasedAtRaw": "2026-12-15T08:53:38Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -880,7 +826,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-42-esensi-pertempuran",
    "chapterTitle": "Bab 42: Esensi Pertempuran",
-   "releasedAtRaw": "2026-12-15T08:53:37Z"
+   "releasedAtRaw": "2026-12-15T08:53:37Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -888,7 +835,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-41-kekuatan-dalam-kebersamaan",
    "chapterTitle": "Bab 41: Kekuatan dalam Kebersamaan",
-   "releasedAtRaw": "2026-12-15T08:53:36Z"
+   "releasedAtRaw": "2026-12-15T08:53:36Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -896,7 +844,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-40-titik-lemah",
    "chapterTitle": "Bab 40: Titik Lemah",
-   "releasedAtRaw": "2026-12-15T08:53:35Z"
+   "releasedAtRaw": "2026-12-15T08:53:35Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -904,7 +853,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-39-perjalanan-ke-barat",
    "chapterTitle": "Bab 39: Perjalanan ke Barat",
-   "releasedAtRaw": "2026-12-15T08:53:35Z"
+   "releasedAtRaw": "2026-12-15T08:53:35Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -912,7 +862,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-38-pertanyaan-di-tengah-kegelapan",
    "chapterTitle": "Bab 38: Pertanyaan di Tengah Kegelapan",
-   "releasedAtRaw": "2026-12-15T08:53:34Z"
+   "releasedAtRaw": "2026-12-15T08:53:34Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -920,7 +871,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-37-mengenal-satu-sama-lain",
    "chapterTitle": "Bab 37: Mengenal Satu Sama Lain",
-   "releasedAtRaw": "2026-12-15T08:53:33Z"
+   "releasedAtRaw": "2026-12-15T08:53:33Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -928,7 +880,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-36-api-unggun",
    "chapterTitle": "Bab 36: Api Unggun",
-   "releasedAtRaw": "2026-12-15T08:53:33Z"
+   "releasedAtRaw": "2026-12-15T08:53:33Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -936,7 +889,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-35-bayangan-bintang-dan-peramal",
    "chapterTitle": "Bab 35: Bayangan, Bintang, dan Peramal",
-   "releasedAtRaw": "2026-12-15T08:53:29Z"
+   "releasedAtRaw": "2026-12-15T08:53:29Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -944,7 +898,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-34-hanya-baja-yang-mengingat",
    "chapterTitle": "Bab 34: Hanya Baja yang Mengingat",
-   "releasedAtRaw": "2026-12-15T08:53:28Z"
+   "releasedAtRaw": "2026-12-15T08:53:28Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -952,7 +907,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-33-pemulung-karapas",
    "chapterTitle": "Bab 33: Pemulung Karapas",
-   "releasedAtRaw": "2026-12-15T08:53:27Z"
+   "releasedAtRaw": "2026-12-15T08:53:27Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -960,7 +916,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-32-membuat-pilihan",
    "chapterTitle": "Bab 32: Membuat Pilihan",
-   "releasedAtRaw": "2026-12-15T08:53:26Z"
+   "releasedAtRaw": "2026-12-15T08:53:26Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -968,7 +925,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-31-air-surut",
    "chapterTitle": "Bab 31: Air Surut",
-   "releasedAtRaw": "2026-12-15T08:53:25Z"
+   "releasedAtRaw": "2026-12-15T08:53:25Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -976,7 +934,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-30-kehampaan-tanpa-bintang",
    "chapterTitle": "Bab 30: Kehampaan Tanpa Bintang",
-   "releasedAtRaw": "2026-12-15T08:53:24Z"
+   "releasedAtRaw": "2026-12-15T08:53:24Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -984,7 +943,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-29-hari-terakhir-di-bumi",
    "chapterTitle": "Bab 29: Hari Terakhir di Bumi",
-   "releasedAtRaw": "2026-12-15T08:53:23Z"
+   "releasedAtRaw": "2026-12-15T08:53:23Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -992,7 +952,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-28-montase-pelatihan",
    "chapterTitle": "Bab 28: Montase Pelatihan",
-   "releasedAtRaw": "2026-12-15T08:53:22Z"
+   "releasedAtRaw": "2026-12-15T08:53:22Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1000,7 +961,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-27-takaran-kekuatan",
    "chapterTitle": "Bab 27: Takaran Kekuatan",
-   "releasedAtRaw": "2026-12-15T08:53:22Z"
+   "releasedAtRaw": "2026-12-15T08:53:22Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1008,7 +970,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-26-anging-star",
    "chapterTitle": "Bab 26: Changing Star",
-   "releasedAtRaw": "2026-12-15T08:53:21Z"
+   "releasedAtRaw": "2026-12-15T08:53:21Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1016,7 +979,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-25-bertahan-hidup-di-alam-liar",
    "chapterTitle": "Bab 25: Bertahan Hidup di Alam Liar",
-   "releasedAtRaw": "2026-12-15T08:53:20Z"
+   "releasedAtRaw": "2026-12-15T08:53:20Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1024,7 +988,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-24-menanjak-di-dunia",
    "chapterTitle": "Bab 24: Menanjak di Dunia",
-   "releasedAtRaw": "2026-12-15T08:53:20Z"
+   "releasedAtRaw": "2026-12-15T08:53:20Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1032,7 +997,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-23-mimpi-dan-nightmare",
    "chapterTitle": "Bab 23: Mimpi dan Nightmare",
-   "releasedAtRaw": "2026-12-15T08:53:19Z"
+   "releasedAtRaw": "2026-12-15T08:53:19Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1040,7 +1006,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-22-pojok-mayat",
    "chapterTitle": "Bab 22: Pojok Mayat",
-   "releasedAtRaw": "2026-12-15T08:53:18Z"
+   "releasedAtRaw": "2026-12-15T08:53:18Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1048,7 +1015,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-21-pertunjukan-pertama",
    "chapterTitle": "Bab 21: Pertunjukan Pertama",
-   "releasedAtRaw": "2026-12-15T08:53:17Z"
+   "releasedAtRaw": "2026-12-15T08:53:17Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1056,7 +1024,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-20-diasingkan-sekali-lagi",
    "chapterTitle": "Bab 20: Diasingkan Sekali Lagi",
-   "releasedAtRaw": "2026-12-15T08:53:16Z"
+   "releasedAtRaw": "2026-12-15T08:53:16Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1064,7 +1033,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-19-menyeberangi-jembatan",
    "chapterTitle": "Bab 19: Menyeberangi Jembatan",
-   "releasedAtRaw": "2026-12-15T08:53:15Z"
+   "releasedAtRaw": "2026-12-15T08:53:15Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1072,7 +1042,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-18-ketiadaan-cahaya",
    "chapterTitle": "Bab 18: Ketiadaan Cahaya",
-   "releasedAtRaw": "2026-12-15T08:53:14Z"
+   "releasedAtRaw": "2026-12-15T08:53:14Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1080,7 +1051,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-17-tiga-kata-sederhana",
    "chapterTitle": "Bab 17: Tiga Kata Sederhana",
-   "releasedAtRaw": "2026-12-15T08:53:14Z"
+   "releasedAtRaw": "2026-12-15T08:53:14Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1088,7 +1060,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-16-kelahiran-kembali",
    "chapterTitle": "Bab 16: Kelahiran Kembali",
-   "releasedAtRaw": "2026-12-15T08:53:13Z"
+   "releasedAtRaw": "2026-12-15T08:53:13Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1096,7 +1069,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-15-shadow-slave",
    "chapterTitle": "Bab 15: Shadow Slave",
-   "releasedAtRaw": "2026-12-15T08:53:12Z"
+   "releasedAtRaw": "2026-12-15T08:53:12Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1104,7 +1078,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-14-ild-of-shadows",
    "chapterTitle": "Bab 14: Child of Shadows",
-   "releasedAtRaw": "2026-12-15T08:53:11Z"
+   "releasedAtRaw": "2026-12-15T08:53:11Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1112,7 +1087,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-13-momen-kebenaran",
    "chapterTitle": "Bab 13: Momen Kebenaran",
-   "releasedAtRaw": "2026-12-15T08:53:10Z"
+   "releasedAtRaw": "2026-12-15T08:53:10Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1120,7 +1096,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-12-bau-darah",
    "chapterTitle": "Bab 12: Bau Darah",
-   "releasedAtRaw": "2026-12-15T08:53:08Z"
+   "releasedAtRaw": "2026-12-15T08:53:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1128,7 +1105,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-11-persimpangan-jalan",
    "chapterTitle": "Bab 11: Persimpangan Jalan",
-   "releasedAtRaw": "2026-12-15T08:53:07Z"
+   "releasedAtRaw": "2026-12-15T08:53:07Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1136,7 +1114,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-10-orang-pertama-yang-gugur",
    "chapterTitle": "Bab 10: Orang Pertama yang Gugur",
-   "releasedAtRaw": "2026-12-15T08:53:06Z"
+   "releasedAtRaw": "2026-12-15T08:53:06Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1144,7 +1123,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-9-angan-angan",
    "chapterTitle": "Bab 9: Angan-angan",
-   "releasedAtRaw": "2026-12-15T08:53:05Z"
+   "releasedAtRaw": "2026-12-15T08:53:05Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1152,7 +1132,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-8-tidak-ada-sama-sekali",
    "chapterTitle": "Bab 8: Tidak Ada Sama Sekali",
-   "releasedAtRaw": "2026-12-15T08:53:05Z"
+   "releasedAtRaw": "2026-12-15T08:53:05Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1160,7 +1141,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-7-tiga-budak-dan-seorang-pahlawan",
    "chapterTitle": "Bab 7: Tiga Budak dan Seorang Pahlawan",
-   "releasedAtRaw": "2026-12-15T08:53:04Z"
+   "releasedAtRaw": "2026-12-15T08:53:04Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1168,7 +1150,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-6-menghadapi-sang-tyrant",
    "chapterTitle": "Bab 6: Menghadapi Sang Tyrant",
-   "releasedAtRaw": "2026-12-15T08:53:04Z"
+   "releasedAtRaw": "2026-12-15T08:53:04Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1176,7 +1159,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-5-rantai-putus",
    "chapterTitle": "Bab 5: Rantai Putus",
-   "releasedAtRaw": "2026-12-15T08:53:03Z"
+   "releasedAtRaw": "2026-12-15T08:53:03Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1184,7 +1168,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-4-raja-gunung",
    "chapterTitle": "Bab 4: Raja Gunung",
-   "releasedAtRaw": "2026-12-15T08:53:02Z"
+   "releasedAtRaw": "2026-12-15T08:53:02Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1192,7 +1177,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-3-rangkaian-takdir",
    "chapterTitle": "Bab 3: Rangkaian Takdir",
-   "releasedAtRaw": "2026-12-15T08:53:02Z"
+   "releasedAtRaw": "2026-12-15T08:53:02Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1200,7 +1186,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-2-kafilah-budak",
    "chapterTitle": "Bab 2: Kafilah Budak",
-   "releasedAtRaw": "2026-12-15T08:53:01Z"
+   "releasedAtRaw": "2026-12-15T08:53:01Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "shadow-slave",
@@ -1208,7 +1195,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shadow-slave-768x1152.webp?v=1797316934",
    "chapterSlug": "bab-1-nightmare-dimulai",
    "chapterTitle": "Bab 1: Nightmare Dimulai",
-   "releasedAtRaw": "2026-12-15T08:52:58Z"
+   "releasedAtRaw": "2026-12-15T08:52:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1216,7 +1204,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-996-permainan-kartu",
    "chapterTitle": "Bab 996: PERMAINAN KARTU",
-   "releasedAtRaw": "2026-12-15T07:56:44Z"
+   "releasedAtRaw": "2026-12-15T07:56:44Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1224,7 +1213,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-995-manusia-kembar-siam",
    "chapterTitle": "Bab 995: “MANUSIA KEMBAR SIAM”",
-   "releasedAtRaw": "2026-12-15T07:56:42Z"
+   "releasedAtRaw": "2026-12-15T07:56:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1232,7 +1222,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-994-pembuka-jalan",
    "chapterTitle": "Bab 994: PEMBUKA JALAN",
-   "releasedAtRaw": "2026-12-15T07:56:41Z"
+   "releasedAtRaw": "2026-12-15T07:56:41Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1240,7 +1231,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-993-kemungkinan-lain",
    "chapterTitle": "Bab 993: KEMUNGKINAN LAIN",
-   "releasedAtRaw": "2026-12-15T07:56:39Z"
+   "releasedAtRaw": "2026-12-15T07:56:39Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1248,7 +1240,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-992-ucapan-selamat-dari-arrodes",
    "chapterTitle": "Bab 992: UCAPAN SELAMAT DARI ARRODES",
-   "releasedAtRaw": "2026-12-15T07:56:38Z"
+   "releasedAtRaw": "2026-12-15T07:56:38Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1256,7 +1249,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-991-ritual-tanpa-balasan",
    "chapterTitle": "Bab 991: RITUAL TANPA “BALASAN”",
-   "releasedAtRaw": "2026-12-15T07:56:38Z"
+   "releasedAtRaw": "2026-12-15T07:56:38Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1264,7 +1258,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-990-ketakutan-batin",
    "chapterTitle": "Bab 990: KETAKUTAN BATIN",
-   "releasedAtRaw": "2026-12-15T07:56:36Z"
+   "releasedAtRaw": "2026-12-15T07:56:36Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1272,7 +1267,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-989-mentor-alger",
    "chapterTitle": "Bab 989: MENTOR ALGER",
-   "releasedAtRaw": "2026-12-15T07:56:31Z"
+   "releasedAtRaw": "2026-12-15T07:56:31Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1280,7 +1276,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-988-operasi-gabungan",
    "chapterTitle": "Bab 988: OPERASI GABUNGAN",
-   "releasedAtRaw": "2026-12-15T07:56:30Z"
+   "releasedAtRaw": "2026-12-15T07:56:30Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1288,7 +1285,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-987-cuci-gudang",
    "chapterTitle": "Bab 987: “CUCI GUDANG”",
-   "releasedAtRaw": "2026-12-15T07:56:28Z"
+   "releasedAtRaw": "2026-12-15T07:56:28Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1296,7 +1294,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-905",
    "chapterTitle": "Bab 905",
-   "releasedAtRaw": "2026-12-15T02:11:41Z"
+   "releasedAtRaw": "2026-12-15T02:11:41Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1304,7 +1303,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-904",
    "chapterTitle": "Bab 904",
-   "releasedAtRaw": "2026-12-15T02:11:40Z"
+   "releasedAtRaw": "2026-12-15T02:11:40Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1312,7 +1312,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-903",
    "chapterTitle": "Bab 903",
-   "releasedAtRaw": "2026-12-15T02:11:40Z"
+   "releasedAtRaw": "2026-12-15T02:11:40Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1320,7 +1321,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-912-sweet-my-home-2",
    "chapterTitle": "Bab 912: Sweet My Home (2)",
-   "releasedAtRaw": "2026-12-15T02:01:44Z"
+   "releasedAtRaw": "2026-12-15T02:01:44Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1328,7 +1330,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-911-sweet-my-home-1",
    "chapterTitle": "Bab 911: Sweet My Home (1)",
-   "releasedAtRaw": "2026-12-15T02:01:44Z"
+   "releasedAtRaw": "2026-12-15T02:01:44Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1336,7 +1339,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-910-pelayaran-3",
    "chapterTitle": "Bab 910: Pelayaran (3)",
-   "releasedAtRaw": "2026-12-15T02:01:43Z"
+   "releasedAtRaw": "2026-12-15T02:01:43Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1344,7 +1348,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-909-pelayaran-2",
    "chapterTitle": "Bab 909: Pelayaran (2)",
-   "releasedAtRaw": "2026-12-15T02:01:42Z"
+   "releasedAtRaw": "2026-12-15T02:01:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1352,7 +1357,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-908-pelayaran-1",
    "chapterTitle": "Bab 908: Pelayaran (1)",
-   "releasedAtRaw": "2026-12-15T02:01:42Z"
+   "releasedAtRaw": "2026-12-15T02:01:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1360,7 +1366,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-907-samudra-luas-2",
    "chapterTitle": "Bab 907: Samudra Luas (2)",
-   "releasedAtRaw": "2026-12-15T02:01:41Z"
+   "releasedAtRaw": "2026-12-15T02:01:41Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -1368,7 +1375,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-906-samudra-luas-1",
    "chapterTitle": "Bab 906: Samudra Luas (1)",
-   "releasedAtRaw": "2026-12-15T02:01:40Z"
+   "releasedAtRaw": "2026-12-15T02:01:40Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1376,7 +1384,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-986-daya-tular-parasitisme",
    "chapterTitle": "Bab 986: “DAYA TULAR” PARASITISME",
-   "releasedAtRaw": "2026-12-15T01:46:32Z"
+   "releasedAtRaw": "2026-12-15T01:46:32Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1384,7 +1393,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-985-blessed-dari-concealment",
    "chapterTitle": "Bab 985: BLESSED DARI CONCEALMENT",
-   "releasedAtRaw": "2026-12-15T01:46:32Z"
+   "releasedAtRaw": "2026-12-15T01:46:32Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1392,7 +1402,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-984-respons-aktif",
    "chapterTitle": "Bab 984: RESPONS AKTIF",
-   "releasedAtRaw": "2026-12-15T01:46:31Z"
+   "releasedAtRaw": "2026-12-15T01:46:31Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1400,7 +1411,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-983-atas-nama-mu",
    "chapterTitle": "Bab 983: ATAS NAMA-MU",
-   "releasedAtRaw": "2026-12-15T01:46:30Z"
+   "releasedAtRaw": "2026-12-15T01:46:30Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1408,7 +1420,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-982-bizarro-sorcerer-vs-parasite",
    "chapterTitle": "Bab 982: BIZARRO SORCERER VS PARASITE",
-   "releasedAtRaw": "2026-12-15T01:46:29Z"
+   "releasedAtRaw": "2026-12-15T01:46:29Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1416,7 +1429,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-981-keputusan-hazel",
    "chapterTitle": "Bab 981: KEPUTUSAN HAZEL",
-   "releasedAtRaw": "2026-12-15T01:46:28Z"
+   "releasedAtRaw": "2026-12-15T01:46:28Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1424,7 +1438,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-980-pilihan-target-parasitisme",
    "chapterTitle": "Bab 980: PILIHAN TARGET PARASITISME",
-   "releasedAtRaw": "2026-12-15T01:46:28Z"
+   "releasedAtRaw": "2026-12-15T01:46:28Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1432,7 +1447,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-979-sukacita-hidup",
    "chapterTitle": "Bab 979: SUKACITA HIDUP",
-   "releasedAtRaw": "2026-12-15T01:46:27Z"
+   "releasedAtRaw": "2026-12-15T01:46:27Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1440,7 +1456,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-978-hadiah",
    "chapterTitle": "Bab 978: HADIAH",
-   "releasedAtRaw": "2026-12-15T01:46:26Z"
+   "releasedAtRaw": "2026-12-15T01:46:26Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1448,223 +1465,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-977-khotbah-pertama",
    "chapterTitle": "Bab 977: KHOTBAH PERTAMA",
-   "releasedAtRaw": "2026-12-15T01:46:25Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-cerpen-bonus",
-   "chapterTitle": "Cerpen Bonus E-Book: Pemburu Mumi",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-kata-penutup",
-   "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-epilog",
-   "chapterTitle": "Epilog",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-bab-4",
-   "chapterTitle": "Bab 4: Hati Seorang Adik",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-bab-3",
-   "chapterTitle": "Bab 3: Bujuk Rayu",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-bab-2",
-   "chapterTitle": "Bab 2: Kakak Beradik",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-bab-1",
-   "chapterTitle": "Bab 1: Adik Kelas",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-prolog",
-   "chapterTitle": "Prolog",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v4-ilustrasi",
-   "chapterTitle": "Ilustrasi",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-cerita-bonus",
-   "chapterTitle": "Cerita Pendek Bonus: Gadis Hemat",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-kata-penutup",
-   "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-epilog",
-   "chapterTitle": "Epilog",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-bab-4",
-   "chapterTitle": "Bab 4: Cincin",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-bab-3",
-   "chapterTitle": "Bab 3: Selingkuh",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-bab-2",
-   "chapterTitle": "Bab 2: Kencan",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-bab-1",
-   "chapterTitle": "Bab 1: Rival",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-prolog",
-   "chapterTitle": "Prolog",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v3-ilustrasi",
-   "chapterTitle": "Ilustrasi",
-   "releasedAtRaw": "2026-12-14T21:10:18Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-cerpen-bonus",
-   "chapterTitle": "Cerpen Bonus E-Book: Nonton Bareng Video Cucu",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-cerita-ekstra",
-   "chapterTitle": "Cerita Ekstra: Aku Jadi Bersikap Lembut pada Cewek yang Paling Kubenci di Kelas",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-kata-penutup",
-   "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-epilog",
-   "chapterTitle": "Epilog",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-bab-4",
-   "chapterTitle": "Bab 4: Resah",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-bab-3",
-   "chapterTitle": "Bab 3: Serangan Malam",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-bab-2",
-   "chapterTitle": "Bab 2: Sahabat",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-bab-1",
-   "chapterTitle": "Bab 1: Buatan Sendiri",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v2-prolog",
-   "chapterTitle": "Prolog",
-   "releasedAtRaw": "2026-12-14T21:00:32Z"
+   "releasedAtRaw": "2026-12-15T01:46:25Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1672,7 +1474,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-kata-penutup",
    "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1680,7 +1483,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-selingan-monolog-kucing-kesayangan-dewa",
    "chapterTitle": "Selingan: Monolog Kucing Kesayangan Dewa",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1688,7 +1492,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-epilog",
    "chapterTitle": "Epilog",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1696,7 +1501,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-bab-6-festival-himegasaki-penentuan-part-2",
    "chapterTitle": "Bab 6: Festival Himegasaki / Penentuan - Part 2",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1704,7 +1510,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-selingan-keseriusan-seijou",
    "chapterTitle": "Selingan: Keseriusan Seijou",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1712,7 +1519,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-bab-5-festival-himegasaki-penentuan-part-1",
    "chapterTitle": "Bab 5: Festival Himegasaki / Penentuan - Part 1",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1720,7 +1528,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-selingan-keseriusan-joou",
    "chapterTitle": "Selingan: Keseriusan Joou",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1728,7 +1537,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-selingan-keseriusan-himegimi",
    "chapterTitle": "Selingan: Keseriusan Himegimi",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1736,7 +1546,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-bab-4-kekacauan-yang-dimulai-dari-pengakuan",
    "chapterTitle": "Bab 4: Kekacauan yang Dimulai dari Pengakuan",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1744,7 +1555,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-selingan-keseriusan-megami",
    "chapterTitle": "Selingan: Keseriusan Megami",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1752,7 +1564,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-bab-3-situasi-kacau-double-date",
    "chapterTitle": "Bab 3: Situasi Kacau Double Date",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1760,7 +1573,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-selingan-keseriusan-hime-ouji",
    "chapterTitle": "Selingan: Keseriusan Hime Ouji",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1768,7 +1582,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-bab-2-turnamen-olahraga",
    "chapterTitle": "Bab 2: Turnamen Olahraga",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1776,7 +1591,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-selingan-keseriusan-sang-yousei",
    "chapterTitle": "Selingan: Keseriusan Sang Yousei",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1784,7 +1600,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-bab-1-amukan-yama-no-ouji",
    "chapterTitle": "Bab 1: Amukan Yama no Ouji (Pangeran Gunung)",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1792,31 +1609,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "vol-2-ilustrasi",
    "chapterTitle": "Ilustrasi",
-   "releasedAtRaw": "2026-12-14T14:40:42Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v1-cerpen-bonus",
-   "chapterTitle": "Cerpen Bonus E-Book: Terapis Andal",
-   "releasedAtRaw": "2026-12-14T14:10:03Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v1-kata-penutup",
-   "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-14T14:10:03Z"
-  },
-  {
-   "novelSlug": "kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta",
-   "novelTitle": "Kurasu No Daikiraina Joshi To Kekkon Suru Koto Ni Natta",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_kurasu-no-daikiraina-joshi-to-kekkon-suru-koto-ni-natta.png?v=1781356607",
-   "chapterSlug": "kurakon-v1-prolog",
-   "chapterTitle": "Prolog",
-   "releasedAtRaw": "2026-12-14T14:10:03Z"
+   "releasedAtRaw": "2026-12-14T14:40:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -1824,7 +1618,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-5-harga-dari-hujan",
    "chapterTitle": "Chapter 5: Harga dari Hujan",
-   "releasedAtRaw": "2026-12-14T13:23:49Z"
+   "releasedAtRaw": "2026-12-14T13:23:49Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -1832,7 +1627,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-4-perasaan-yang-tak-bisa-kuberi-nama",
    "chapterTitle": "Chapter 4: Perasaan yang Tak Bisa Kuberi Nama",
-   "releasedAtRaw": "2026-12-14T13:23:48Z"
+   "releasedAtRaw": "2026-12-14T13:23:48Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -1840,7 +1636,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-3-kesalahan-yui",
    "chapterTitle": "Chapter 3: Kesalahan Yui",
-   "releasedAtRaw": "2026-12-14T13:23:47Z"
+   "releasedAtRaw": "2026-12-14T13:23:47Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -1848,7 +1645,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-2-yui-yang-mesum",
    "chapterTitle": "Chapter 2: Yui yang Mesum",
-   "releasedAtRaw": "2026-12-14T13:23:46Z"
+   "releasedAtRaw": "2026-12-14T13:23:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior",
@@ -1856,7 +1654,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_how-about-afternoon-tea-my-impure-yet-devoted-life-with-my-senior-768x1091.webp?v=1797254386",
    "chapterSlug": "chapter-1-sosok-bernama-ichinose-yui",
    "chapterTitle": "Chapter 1: Sosok Bernama Ichinose Yui",
-   "releasedAtRaw": "2026-12-14T13:23:42Z"
+   "releasedAtRaw": "2026-12-14T13:23:42Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1864,7 +1663,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "kata-penutup",
    "chapterTitle": "Kata Penutup",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1872,7 +1672,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "selingan-monolog-sang-yami-no-seijou",
    "chapterTitle": "Selingan: Monolog Sang Yami no Seijou",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1880,7 +1681,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "bab-5-yami-no-seijou",
    "chapterTitle": "Bab 5: Yami no Seijou (Darkness of Saintess)",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1888,7 +1690,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "selingan-monolog-sang-koori-no-joou",
    "chapterTitle": "Selingan: Monolog Sang Koori no Joou",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1896,7 +1699,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "bab-4-koori-no-joou",
    "chapterTitle": "Bab 4: Koori no Joou (Ratu Es)",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1904,7 +1708,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "selingan-monolog-sang-koori-no-himegimi",
    "chapterTitle": "Selingan: Monolog Sang Koori no Himegimi",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1912,7 +1717,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "bab-3-koori-no-himegimi",
    "chapterTitle": "Bab 3: Koori no Himegimi (Putri Es)",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1920,7 +1726,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "selingan-monolog-sang-hime-ouji",
    "chapterTitle": "Selingan: Monolog Sang Hime Ouji",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1928,7 +1735,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "selingan-monolog-sang-megami",
    "chapterTitle": "Selingan: Monolog Sang Megami",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1936,7 +1744,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "bab-2-tsuchi-no-megami-dan-hime-ouji",
    "chapterTitle": "Bab 2: Tsuchi no Megami dan Hime Ouji (Dewi Bumi dan Pangeran Putri)",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1944,7 +1753,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "selingan-monolog-sang-yousei",
    "chapterTitle": "Selingan: Monolog Sang Yousei",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1952,7 +1762,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "bab-1-kaze-no-yousei",
    "chapterTitle": "Bab 1: Kaze no Yousei (Sang Peri Angin)",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1960,7 +1771,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "prolog",
    "chapterTitle": "Prolog",
-   "releasedAtRaw": "2026-12-14T11:37:08Z"
+   "releasedAtRaw": "2026-12-14T11:37:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken",
@@ -1968,7 +1780,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_gakuen-no-hime-kouryaku-hajimetara-shuraba-ni-natteta-ken-768x1097.webp?v=1791621980",
    "chapterSlug": "ilustrasi",
    "chapterTitle": "Ilustrasi",
-   "releasedAtRaw": "2026-12-14T11:36:58Z"
+   "releasedAtRaw": "2026-12-14T11:36:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1976,7 +1789,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-976-pengikut-fanatik",
    "chapterTitle": "Bab 976: PENGIKUT FANATIK",
-   "releasedAtRaw": "2026-12-14T11:29:31Z"
+   "releasedAtRaw": "2026-12-14T11:29:31Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1984,7 +1798,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-975-perasaan-yang-familier",
    "chapterTitle": "Bab 975: PERASAAN YANG FAMILIER",
-   "releasedAtRaw": "2026-12-14T11:29:30Z"
+   "releasedAtRaw": "2026-12-14T11:29:30Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -1992,7 +1807,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-974-dunia-batin",
    "chapterTitle": "Bab 974: DUNIA BATIN",
-   "releasedAtRaw": "2026-12-14T11:29:29Z"
+   "releasedAtRaw": "2026-12-14T11:29:29Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -2000,7 +1816,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-973-malaikat-baru",
    "chapterTitle": "Bab 973: “MALAIKAT” BARU",
-   "releasedAtRaw": "2026-12-14T11:29:29Z"
+   "releasedAtRaw": "2026-12-14T11:29:29Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -2008,7 +1825,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-972-ingatan-nast",
    "chapterTitle": "Bab 972: INGATAN NAST",
-   "releasedAtRaw": "2026-12-14T11:29:28Z"
+   "releasedAtRaw": "2026-12-14T11:29:28Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -2016,7 +1834,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-971-menahan-diri",
    "chapterTitle": "Bab 971: MENAHAN DIRI",
-   "releasedAtRaw": "2026-12-14T11:29:27Z"
+   "releasedAtRaw": "2026-12-14T11:29:27Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -2024,7 +1843,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-970-bakat-menggalang-donasi",
    "chapterTitle": "Bab 970: BAKAT MENGGALANG DONASI",
-   "releasedAtRaw": "2026-12-14T11:29:26Z"
+   "releasedAtRaw": "2026-12-14T11:29:26Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -2032,7 +1852,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-969-duke",
    "chapterTitle": "Bab 969: DUKE",
-   "releasedAtRaw": "2026-12-14T11:29:26Z"
+   "releasedAtRaw": "2026-12-14T11:29:26Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -2040,7 +1861,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-968-saint-yang-turun",
    "chapterTitle": "Bab 968: SAINT YANG “TURUN”",
-   "releasedAtRaw": "2026-12-14T11:29:25Z"
+   "releasedAtRaw": "2026-12-14T11:29:25Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "lord-of-the-mysteries",
@@ -2048,7 +1870,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_lord-of-the-mysteries-768x1024.webp?v=1792048078",
    "chapterSlug": "bab-967-wahyu",
    "chapterTitle": "Bab 967: “WAHYU”",
-   "releasedAtRaw": "2026-12-14T11:29:23Z"
+   "releasedAtRaw": "2026-12-14T11:29:23Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2056,7 +1879,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-902-optimalisasi-2",
    "chapterTitle": "Bab 902: Optimalisasi (2)",
-   "releasedAtRaw": "2026-12-14T09:56:29Z"
+   "releasedAtRaw": "2026-12-14T09:56:29Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2064,7 +1888,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-901-optimalisasi-1",
    "chapterTitle": "Bab 901: Optimalisasi (1)",
-   "releasedAtRaw": "2026-12-14T09:56:28Z"
+   "releasedAtRaw": "2026-12-14T09:56:28Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2072,7 +1897,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-900-waktunya-kembali-3",
    "chapterTitle": "Bab 900: Waktunya Kembali (3)",
-   "releasedAtRaw": "2026-12-14T09:56:27Z"
+   "releasedAtRaw": "2026-12-14T09:56:27Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2080,7 +1906,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-899-waktunya-kembali-2",
    "chapterTitle": "Bab 899: Waktunya Kembali (2)",
-   "releasedAtRaw": "2026-12-14T09:56:27Z"
+   "releasedAtRaw": "2026-12-14T09:56:27Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2088,7 +1915,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-898-waktunya-kembali-1",
    "chapterTitle": "Bab 898: Waktunya Kembali (1)",
-   "releasedAtRaw": "2026-12-14T09:56:26Z"
+   "releasedAtRaw": "2026-12-14T09:56:26Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2096,7 +1924,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-897-bukan-pemakaman-3",
    "chapterTitle": "Bab 897: Bukan Pemakaman (3)",
-   "releasedAtRaw": "2026-12-14T09:56:25Z"
+   "releasedAtRaw": "2026-12-14T09:56:25Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2104,7 +1933,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-896-bukan-pemakaman-2",
    "chapterTitle": "Bab 896: Bukan Pemakaman (2)",
-   "releasedAtRaw": "2026-12-14T09:56:25Z"
+   "releasedAtRaw": "2026-12-14T09:56:25Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2112,7 +1942,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-895-bukan-pemakaman-1",
    "chapterTitle": "Bab 895: Bukan Pemakaman (1)",
-   "releasedAtRaw": "2026-12-14T09:56:24Z"
+   "releasedAtRaw": "2026-12-14T09:56:24Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2120,7 +1951,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-894-demi-1",
    "chapterTitle": "Bab 894: Demi (1)",
-   "releasedAtRaw": "2026-12-14T09:56:23Z"
+   "releasedAtRaw": "2026-12-14T09:56:23Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2128,7 +1960,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-893-kelonggaran-sesaat-3",
    "chapterTitle": "Bab 893: Kelonggaran Sesaat (3)",
-   "releasedAtRaw": "2026-12-14T09:56:22Z"
+   "releasedAtRaw": "2026-12-14T09:56:22Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2136,7 +1969,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-892-kelonggaran-sesaat-2",
    "chapterTitle": "Bab 892: Kelonggaran Sesaat (2)",
-   "releasedAtRaw": "2026-12-14T09:56:22Z"
+   "releasedAtRaw": "2026-12-14T09:56:22Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2144,7 +1978,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-891-kelonggaran-sesaat-1",
    "chapterTitle": "Bab 891: Kelonggaran Sesaat (1)",
-   "releasedAtRaw": "2026-12-14T09:56:21Z"
+   "releasedAtRaw": "2026-12-14T09:56:21Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2152,7 +1987,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-890-hukuman-langit-3",
    "chapterTitle": "Bab 890: Hukuman Langit (3)",
-   "releasedAtRaw": "2026-12-14T09:56:20Z"
+   "releasedAtRaw": "2026-12-14T09:56:20Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2160,7 +1996,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-889-hukuman-langit-2",
    "chapterTitle": "Bab 889: Hukuman Langit (2)",
-   "releasedAtRaw": "2026-12-14T09:56:19Z"
+   "releasedAtRaw": "2026-12-14T09:56:19Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2168,7 +2005,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-888-hukuman-langit-1",
    "chapterTitle": "Bab 888: Hukuman Langit (1)",
-   "releasedAtRaw": "2026-12-14T09:56:18Z"
+   "releasedAtRaw": "2026-12-14T09:56:18Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2176,7 +2014,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-887-perang-suci-4",
    "chapterTitle": "Bab 887: Perang Suci (4)",
-   "releasedAtRaw": "2026-12-14T09:56:18Z"
+   "releasedAtRaw": "2026-12-14T09:56:18Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2184,7 +2023,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-886-perang-suci-3",
    "chapterTitle": "Bab 886: Perang Suci (3)",
-   "releasedAtRaw": "2026-12-14T09:56:17Z"
+   "releasedAtRaw": "2026-12-14T09:56:17Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2192,7 +2032,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-885-perang-suci-2",
    "chapterTitle": "Bab 885: Perang Suci (2)",
-   "releasedAtRaw": "2026-12-14T09:56:16Z"
+   "releasedAtRaw": "2026-12-14T09:56:16Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2200,7 +2041,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-884-perang-suci-1",
    "chapterTitle": "Bab 884: Perang Suci (1)",
-   "releasedAtRaw": "2026-12-14T09:56:15Z"
+   "releasedAtRaw": "2026-12-14T09:56:15Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2208,7 +2050,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-883-perundingan-2",
    "chapterTitle": "Bab 883: Perundingan (2)",
-   "releasedAtRaw": "2026-12-14T09:56:15Z"
+   "releasedAtRaw": "2026-12-14T09:56:15Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2216,7 +2059,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-882-perundingan-1",
    "chapterTitle": "Bab 882: Perundingan (1)",
-   "releasedAtRaw": "2026-12-14T09:56:14Z"
+   "releasedAtRaw": "2026-12-14T09:56:14Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2224,7 +2068,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-881-tak-terduga-5",
    "chapterTitle": "Bab 881: Tak Terduga (5)",
-   "releasedAtRaw": "2026-12-14T09:56:13Z"
+   "releasedAtRaw": "2026-12-14T09:56:13Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2232,7 +2077,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-880-tak-terduga-4",
    "chapterTitle": "Bab 880: Tak Terduga (4)",
-   "releasedAtRaw": "2026-12-14T09:56:13Z"
+   "releasedAtRaw": "2026-12-14T09:56:13Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2240,7 +2086,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-879-tak-terduga-3",
    "chapterTitle": "Bab 879: Tak Terduga (3)",
-   "releasedAtRaw": "2026-12-14T09:56:12Z"
+   "releasedAtRaw": "2026-12-14T09:56:12Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2248,7 +2095,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-878-tak-terduga-2",
    "chapterTitle": "Bab 878: Tak Terduga (2)",
-   "releasedAtRaw": "2026-12-14T09:56:11Z"
+   "releasedAtRaw": "2026-12-14T09:56:11Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "i-got-a-gallery-in-the-wild",
@@ -2256,7 +2104,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_i-got-a-gallery-in-the-wild-768x1070.webp?v=1796799678",
    "chapterSlug": "bab-877-tak-terduga-1",
    "chapterTitle": "Bab 877: Tak Terduga (1)",
-   "releasedAtRaw": "2026-12-14T09:56:08Z"
+   "releasedAtRaw": "2026-12-14T09:56:08Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta",
@@ -2264,7 +2113,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-768x1090.webp?v=1797239606",
    "chapterSlug": "bab-5",
    "chapterTitle": "Bab 5",
-   "releasedAtRaw": "2026-12-14T09:14:58Z"
+   "releasedAtRaw": "2026-12-14T09:14:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta",
@@ -2272,7 +2122,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-768x1090.webp?v=1797239606",
    "chapterSlug": "bab-4",
    "chapterTitle": "Bab 4",
-   "releasedAtRaw": "2026-12-14T09:14:58Z"
+   "releasedAtRaw": "2026-12-14T09:14:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta",
@@ -2280,7 +2131,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-768x1090.webp?v=1797239606",
    "chapterSlug": "bab-3",
    "chapterTitle": "Bab 3",
-   "releasedAtRaw": "2026-12-14T09:14:58Z"
+   "releasedAtRaw": "2026-12-14T09:14:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta",
@@ -2288,7 +2140,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-768x1090.webp?v=1797239606",
    "chapterSlug": "bab-2",
    "chapterTitle": "Bab 2",
-   "releasedAtRaw": "2026-12-14T09:14:58Z"
+   "releasedAtRaw": "2026-12-14T09:14:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta",
@@ -2296,7 +2149,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-768x1090.webp?v=1797239606",
    "chapterSlug": "bab-1",
    "chapterTitle": "Bab 1",
-   "releasedAtRaw": "2026-12-14T09:14:58Z"
+   "releasedAtRaw": "2026-12-14T09:14:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta",
@@ -2304,7 +2158,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_nomitomodachi-no-neet-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-768x1090.webp?v=1797239606",
    "chapterSlug": "ilustrasi",
    "chapterTitle": "Ilustrasi",
-   "releasedAtRaw": "2026-12-14T09:14:58Z"
+   "releasedAtRaw": "2026-12-14T09:14:58Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2312,7 +2167,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1312",
    "chapterTitle": "Bab 1312: End",
-   "releasedAtRaw": "2026-12-14T08:53:54Z"
+   "releasedAtRaw": "2026-12-14T08:53:54Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2320,7 +2176,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1311",
    "chapterTitle": "Bab 1311",
-   "releasedAtRaw": "2026-12-14T08:53:53Z"
+   "releasedAtRaw": "2026-12-14T08:53:53Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2328,7 +2185,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1310",
    "chapterTitle": "Bab 1310",
-   "releasedAtRaw": "2026-12-14T08:53:53Z"
+   "releasedAtRaw": "2026-12-14T08:53:53Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2336,7 +2194,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1309",
    "chapterTitle": "Bab 1309",
-   "releasedAtRaw": "2026-12-14T08:53:52Z"
+   "releasedAtRaw": "2026-12-14T08:53:52Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2344,7 +2203,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1308",
    "chapterTitle": "Bab 1308",
-   "releasedAtRaw": "2026-12-14T08:53:51Z"
+   "releasedAtRaw": "2026-12-14T08:53:51Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2352,7 +2212,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1307",
    "chapterTitle": "Bab 1307",
-   "releasedAtRaw": "2026-12-14T08:53:50Z"
+   "releasedAtRaw": "2026-12-14T08:53:50Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2360,7 +2221,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1306",
    "chapterTitle": "Bab 1306",
-   "releasedAtRaw": "2026-12-14T08:53:50Z"
+   "releasedAtRaw": "2026-12-14T08:53:50Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2368,7 +2230,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1305",
    "chapterTitle": "Bab 1305",
-   "releasedAtRaw": "2026-12-14T08:53:48Z"
+   "releasedAtRaw": "2026-12-14T08:53:48Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2376,7 +2239,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1304",
    "chapterTitle": "Bab 1304",
-   "releasedAtRaw": "2026-12-14T08:53:48Z"
+   "releasedAtRaw": "2026-12-14T08:53:48Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2384,7 +2248,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1303",
    "chapterTitle": "Bab 1303",
-   "releasedAtRaw": "2026-12-14T08:53:47Z"
+   "releasedAtRaw": "2026-12-14T08:53:47Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2392,7 +2257,8 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1302",
    "chapterTitle": "Bab 1302",
-   "releasedAtRaw": "2026-12-14T08:53:46Z"
+   "releasedAtRaw": "2026-12-14T08:53:46Z",
+   "source": "archtranslation"
   },
   {
    "novelSlug": "legendary-hero-is-an-academy-honors-student",
@@ -2400,7 +2266,530 @@
    "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_legendary-hero-is-an-academy-honors-student.webp?v=1794849448",
    "chapterSlug": "bab-1301",
    "chapterTitle": "Bab 1301",
-   "releasedAtRaw": "2026-12-14T08:53:46Z"
+   "releasedAtRaw": "2026-12-14T08:53:46Z",
+   "source": "archtranslation"
+  },
+  {
+   "novelSlug": "class-no-quarter-bishoujo-ga-gimai-ni-natta-shiranai-uchi-ni-kudoiteta-quarter-beauty",
+   "novelTitle": "Class no Quarter Bishoujo ga Gimai ni Natta. Shiranai Uchi ni Kudoiteta. Quarter Beauty",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/index-3_1-12d1a3dede.webp",
+   "chapterSlug": "class-no-quarter-bishoujo-ga-gimai-ni-natta-shiranai-uchi-ni-kudoiteta-quarter-beauty-volume-3-cerita-pendek-bahasa-indonesia",
+   "chapterTitle": "Cerita Pendek",
+   "releasedAtRaw": "2026-10-19T10:03:20Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "konna-kawaii-iinazuke-ga-iru-no-ni-hoka-no-ko-ga-suki-nano",
+   "novelTitle": "Konna Kawaii Iinazuke ga Iru no ni, Hoka no Ko ga Suki nano?",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/2-269eb36441-5.webp",
+   "chapterSlug": "konna-kawaii-iinazuke-ga-iru-no-ni-hoka-no-ko-ga-suki-nano-volume-3-kata-penutup-bahasa-indonesia",
+   "chapterTitle": "Kata Penutup",
+   "releasedAtRaw": "2026-10-19T08:03:06Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "futago-matomete-kanojo-ni-shinai",
+   "novelTitle": "Futago matomete “kanojo” ni shinai?",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/0003_00001-1-d049b3f908.webp",
+   "chapterSlug": "futago-matomete-kanojo-ni-shinai-volume-7-kata-penutup-bahasa-indonesia",
+   "chapterTitle": "Kata Penutup",
+   "releasedAtRaw": "2026-10-19T05:17:18Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "kono-monogatari-o-kimi-ni-sasagu",
+   "novelTitle": "Kono Monogatari O Kimi Ni Sasagu",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/0001_00001-8198af1dcc.webp",
+   "chapterSlug": "kono-monogatari-o-kimi-ni-sasagu-volume-1-epilog-bahasa-indonesia",
+   "chapterTitle": "Epilog",
+   "releasedAtRaw": "2026-10-19T05:01:03Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "shibou-endo-o-kaihi-shita-gyaruge-no-hirointachi-ga-ore-no-%e3%80%90nikkichou%e3%80%91-o-yonde-himitsu-o-shittarashii",
+   "novelTitle": "Shibou Endo o Kaihi shita Gyaruge no Hirointachi ga Ore no 【Nikkichou】 o Yonde Himitsu o Shittarashii",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/0001_cover2-8414326c0c.webp",
+   "chapterSlug": "shibou-endo-o-kaihi-shita-gyaruge-no-hirointachi-ga-ore-no-nikkichou-o-yonde-himitsu-o-shittarashii-volume-1-kisah-ekstra-buku-harian-setelahnya-bahasa-indonesia",
+   "chapterTitle": "Kisah Ekstra: Buku Harian Setelahnya",
+   "releasedAtRaw": "2026-10-19T03:31:12Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "hell-mode-yarikomi-suki-no-gamer-wa-haisettei-no-isekai-de-musou-suru",
+   "novelTitle": "Hell Mode: Yarikomi Suki No Gamer Wa Haisettei No Isekai De Musou Suru",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/Cover-ca4113cd42-54.webp",
+   "chapterSlug": "hell-mode-yarikomi-suki-no-gamer-wa-haisettei-no-isekai-de-musou-suru-volume-12-cerita-pendek-bonus-bahasa-indonesia",
+   "chapterTitle": "Cerita Pendek Bonus",
+   "releasedAtRaw": "2026-10-19T03:22:15Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "10-nen-buri-ni-saikai-shita-kusogaki-wa-seijun-bishojo-jk-ni-seicho-shite-ita",
+   "novelTitle": "10-Nen-buri ni Saikai Shita Kusogaki wa Seijun Bishōjo JK ni Seichō Shite Ita",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/image-77c11f7195.webp",
+   "chapterSlug": "10-nen-buri-ni-saikai-shita-kusogaki-wa-seijun-bishjo-jk-ni-seich-shite-ita-volume-7-kata-penutup-bahasa-indonesia",
+   "chapterTitle": "Kata Penutup",
+   "releasedAtRaw": "2026-10-19T03:07:11Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "shinwa-densetsu-no-eiyuu-no-isekaitan",
+   "novelTitle": "Shinwa Densetsu no Eiyuu no Isekaitan",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/Cover-ca4113cd42-38.webp",
+   "chapterSlug": "shinwa-densetsu-no-eiyuu-no-isekaitan-volume-13-kata-penutup-kata-penutup-di-dalam-kata-penutup-bahasa-indonesia",
+   "chapterTitle": "Kata Penutup & Kata Penutup di Dalam Kata Penutup",
+   "releasedAtRaw": "2026-10-18T09:13:26Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "seirei-gensouki",
+   "novelTitle": "Seirei Gensouki",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/Cover-ca4113cd42-11.webp",
+   "chapterSlug": "seirei-gensouki-volume-27-cerita-pendek-bonus-bahasa-indonesia",
+   "chapterTitle": "Cerita Pendek Bonus",
+   "releasedAtRaw": "2026-10-18T04:27:13Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "saijo-no-osewa",
+   "novelTitle": "Saijo no Osewa Takane no Hana-darakena Meimon-kou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/0001_image_2025-06-09_080428713-467431b0c3.webp",
+   "chapterSlug": "saijo-no-osewa-volume-8-kata-penutup-bahasa-indonesia",
+   "chapterTitle": "Kata Penutup",
+   "releasedAtRaw": "2026-10-17T09:10:07Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "tanin-wo-yosetsukenai-buaisouna-joshi-ni-sekkyou-shitara",
+   "novelTitle": "Tanin wo Yosetsukenai Buaisouna Joshi ni Sekkyou shitara, Mechakucha Natsukareta",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/cover-4b2c8a9009.webp",
+   "chapterSlug": "tanin-wo-yosetsukenai-buaisouna-joshi-ni-sekkyou-shitara-volume-2-ss-01-kencan-karaoke-antara-sayaka-ookusu-dan-shiori-fujisaki-bahasa-indonesia",
+   "chapterTitle": "SS 01: Kencan Karaoke antara Sayaka Ookusu dan Shiori Fujisaki",
+   "releasedAtRaw": "2026-10-16T05:55:55Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "eroge-no-heroine-wo-netoru-otoko-ni-tensei-shitaga",
+   "novelTitle": "Eroge no Heroine wo Netoru Otoko ni Tensei Shitaga, Ore wa Zettai ni Netoranai",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/I-Was-Reincarnated-as-a-Man-Who-Cuckolds-Erotic-Heroines-but-I-Will-Never-Cuckold-Them-1.jpg",
+   "chapterSlug": "eroge-no-heroine-wo-netoru-otoko-ni-tensei-shitaga-ore-wa-zettai-ni-netoranai-v4-ss-masa-depan-bahasa-indonesia",
+   "chapterTitle": "V4 SS: Masa Depan",
+   "releasedAtRaw": "2026-10-15T09:11:56Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "shujinkou-no-osananajimi-ga",
+   "novelTitle": "Shujinkou no Osananajimi ga, Wakiyaku no Ore ni Gui Gui Kuru",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/The-Protagonists-Childhood-Friend-is-Coming-On-Strong-to-Me-a-Mob.jpg",
+   "chapterSlug": "shujinkou-no-osananajimi-ga-wakiyaku-no-ore-ni-gui-gui-kuru-volume-3-kata-penutup-bahasa-indonesia",
+   "chapterTitle": "Kata Penutup",
+   "releasedAtRaw": "2026-10-15T05:00:57Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "ore-ni-trauma-o-ataeta-joshi-tachi-ga-chirachira-mite-kuru-kedo",
+   "novelTitle": "Ore ni Trauma o Ataeta Joshi-tachi ga Chirachira Mite Kuru kedo, Zannen desu ga Teokure desu",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2026/10/The-Girls-Who-Traumatized-Me-Keep-Glancing-at-Me-but-Alas-Its-Too-Late.jpg",
+   "chapterSlug": "ore-ni-trauma-o-ataeta-joshi-tachi-ga-chirachira-mite-kuru-kedo-zannen-desu-ga-teokure-desu-v6-epilogue-2-melancholy-of-the-goddess-bahasa-indonesia",
+   "chapterTitle": "Epilogue 2_ Melancholy of the Goddess",
+   "releasedAtRaw": "2026-10-15T03:53:01Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "toaru-majutsu-no-index",
+   "novelTitle": "Toaru Majutsu no Index",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/07/toarumajutsu.png",
+   "chapterSlug": "toaru-majutsu-no-index-volume-24ss-chapter-23-afterword-bahasa-indonesia",
+   "chapterTitle": "SS Chapter 23 – Afterword",
+   "releasedAtRaw": "2025-07-04T21:12:59Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "toaru-majutsu-no-index-new-testament",
+   "novelTitle": "Toaru Majutsu no Index: New Testament",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/07/taoruindex.jpg",
+   "chapterSlug": "toaru-majutsu-no-index-new-testament-volume-23-chapter-ss-bahasa-indonesia",
+   "chapterTitle": "Chapter SS",
+   "releasedAtRaw": "2025-07-04T20:06:44Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "madan-no-ou-to-vanadis",
+   "novelTitle": "Madan no Ou to Vanadis",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/madannoou.jpg",
+   "chapterSlug": "madan-no-ou-to-vanadis-volume-18-chapter-4-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 4 Tamat",
+   "releasedAtRaw": "2025-04-27T01:40:20Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "gakusen-toshi-asterisk",
+   "novelTitle": "Gakusen Toshi Asterisk",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/image001-20.jpg",
+   "chapterSlug": "gakusen-toshi-asterisk-volume-17-chapter-8-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 8 Tamat",
+   "releasedAtRaw": "2025-04-26T22:09:52Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "hataraku-maou-sama",
+   "novelTitle": "Hataraku Maou-sama!",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Hataraku-Maou-sama-Volume-20.jpeg",
+   "chapterSlug": "hataraku-maou-sama-volume-21-chapter-10-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 10 Tamat",
+   "releasedAtRaw": "2025-04-26T20:51:08Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "seiken-tsukai-no-world-break",
+   "novelTitle": "Seiken Tsukai no World Break",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Seiken-Tsukai-no-Kinju-Eishou-1.jpg",
+   "chapterSlug": "seiken-tsukai-no-world-break-volume-22-chapter-11-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 11 Tamat",
+   "releasedAtRaw": "2025-04-26T11:37:09Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "seirei-tsukai-no-blade-dance",
+   "novelTitle": "Seirei Tsukai no Blade Dance",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/STnBD_V01_cover.jpg",
+   "chapterSlug": "seirei-tsukai-no-blade-dance-volume-20-chapter-12-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 12 Tamat",
+   "releasedAtRaw": "2025-04-26T00:27:25Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "campione",
+   "novelTitle": "Campione!",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/campione.jpg",
+   "chapterSlug": "campione-volume-22-extra-chapter-9-tamat-side-story-bahasa-indonesia",
+   "chapterTitle": "Extra Chapter 9 Tamat – Side Story",
+   "releasedAtRaw": "2025-04-24T18:04:44Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "risou-no-seijo",
+   "novelTitle": "Risou no Seijo? Zannen, Nise Seijo deshita! ~ Kuso of the Year to Yobareta Akuyaku ni Tensei Shita n daga ~",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Fake-Saint-Of-The-Year-1.jpg",
+   "chapterSlug": "risou-no-seijo-volume-4-chapter-25-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 25 Tamat",
+   "releasedAtRaw": "2025-04-24T09:27:15Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "choujin-koukousei-tachi-wa-isekai-demo-yoyuu-de-ikinuku-you-desu",
+   "novelTitle": "Choujin Koukousei-tachi wa Isekai demo Yoyuu de Ikinuku you desu!",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/image001-19.jpg",
+   "chapterSlug": "choujin-koukousei-tachi-wa-isekai-demo-yoyuu-de-ikinuku-you-desu-volume-10-chapter-5-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 5 Tamat",
+   "releasedAtRaw": "2025-04-24T06:05:33Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "tatoeba-last-dungeon",
+   "novelTitle": "Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu Youna Monogatari",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/image001-18.jpg",
+   "chapterSlug": "tatoeba-last-dungeon-volume-7-chapter-6-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 6 Tamat",
+   "releasedAtRaw": "2025-04-24T03:47:13Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "gekitotsu-no-hexennacht",
+   "novelTitle": "Gekitotsu no Hexennacht",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/gekitotsuno.jpg",
+   "chapterSlug": "gekitotsu-no-hexennacht-volume-4-chapter-19-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 19 Tamat",
+   "releasedAtRaw": "2025-04-23T13:04:33Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "unnamed-memory",
+   "novelTitle": "Unnamed Memory",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/unnamedmemory_v1b.jpg",
+   "chapterSlug": "unnamed-memory-volume-6-chapter-11-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 11 Tamat",
+   "releasedAtRaw": "2025-04-23T12:50:19Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "konyaku-haki-wo-neratte-kioku-soushitsu-no-furi-wo-shitara",
+   "novelTitle": "Konyaku Haki wo Neratte Kioku Soushitsu no Furi wo Shitara, Sokkenai Taido datta",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/image001-17.jpg",
+   "chapterSlug": "konyaku-haki-wo-neratte-kioku-soushitsu-no-furi-wo-shitara-sokkenai-taido-datta-volume-2-chapter-30-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 30 Tamat",
+   "releasedAtRaw": "2025-04-17T15:03:13Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "boku-wa-isekai-de-fuyo-mahou-to-shoukan-mahou-wo-tenbin-ni-kakeru",
+   "novelTitle": "Boku wa Isekai de Fuyo Mahou to Shoukan Mahou wo Tenbin ni Kakeru",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Balancing-My-Support-Magic-and-Summoning-Magic-in-Another-World-LN.jpg",
+   "chapterSlug": "boku-wa-isekai-de-fuyo-mahou-to-shoukan-mahou-wo-tenbin-ni-kakeru-volume-9-chapter-37-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 37 Tamat",
+   "releasedAtRaw": "2025-04-17T01:44:38Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "shinigami-ni-sodaterareta-shoujo-wa-shikkoku-no-ken-wo-mune-ni-idaku",
+   "novelTitle": "Shinigami ni Sodaterareta Shoujo wa Shikkoku no Ken wo Mune ni Idaku",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/vdagbhdhaefjhnaejhafgrj.jpg",
+   "chapterSlug": "shinigami-ni-sodaterareta-shoujo-wa-shikkoku-no-ken-wo-mune-ni-idaku-volume-8-chapter-13-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 13 Tamat",
+   "releasedAtRaw": "2025-04-16T15:12:23Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "mahouka-koukou-no-rettousei",
+   "novelTitle": "Mahouka Koukou no Rettousei",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/latest-30.jpg",
+   "chapterSlug": "mahouka-koukou-no-rettousei-volume-24-chapter-9-bahasa-indonesia",
+   "chapterTitle": "Chapter 9",
+   "releasedAtRaw": "2025-04-15T22:24:10Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "musume-janakute-mama-ga-sukinano",
+   "novelTitle": "Musume Janakute Mama ga Sukinano!?",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/cover-1-1.jpg",
+   "chapterSlug": "musume-janakute-mama-ga-sukinano-volume-7-chapter-8-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 8 Tamat",
+   "releasedAtRaw": "2025-04-15T10:27:07Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "mushoku-tensei",
+   "novelTitle": "Mushoku Tensei",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/mushokujobten.jpg",
+   "chapterSlug": "mushoku-tensei-volume-redundant-reincarnation-2-chapter-14-bahasa-indonesia",
+   "chapterTitle": "Chapter 14",
+   "releasedAtRaw": "2025-04-15T10:02:03Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "aobara-hime-no-yarinaoshi-kakumeiki",
+   "novelTitle": "Aobara-hime no Yarinaoshi Kakumeiki",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Aobara-hime-no-Yarinaoshi-Kakumeiki.jpg",
+   "chapterSlug": "aobara-hime-no-yarinaoshi-kakumeiki-volume-3-chapter-8-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 8 Tamat",
+   "releasedAtRaw": "2025-04-15T07:27:57Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "sokushi-cheat-ga-saikyou-sugite",
+   "novelTitle": "Sokushi Cheat ga Saikyou Sugite, Isekai no Yatsura ga Marude Aite ni Naranai n Desu ga",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Instant-Death.jpg",
+   "chapterSlug": "sokushi-cheat-ga-saikyou-sugite-isekai-no-yatsura-ga-marude-aite-ni-naranai-n-desu-ga-volume-15-after-story-chapter-12-bahasa-indonesia",
+   "chapterTitle": "After Story Chapter 12",
+   "releasedAtRaw": "2025-04-15T05:01:52Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "ore-no-pet-wa-seijo-sama",
+   "novelTitle": "Ore no Pet wa Seijo-sama",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/seijo-sama.jpg",
+   "chapterSlug": "ore-no-pet-wa-seijo-sama-volume-4-chapter-18-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 18 Tamat",
+   "releasedAtRaw": "2025-04-13T11:34:45Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "isekai-konyoku-monogatari",
+   "novelTitle": "Isekai Konyoku Monogatari",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/t_700x780.jpg",
+   "chapterSlug": "isekai-konyoku-monogatari-volume-7-chapter-6-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 6 Tamat",
+   "releasedAtRaw": "2025-04-13T09:43:20Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "last-round-arthurs-kuzu-arthur-to-gedou-merlin",
+   "novelTitle": "Last Round Arthurs: Kuzu Arthur to Gedou Merlin",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/91pegQUXP-L._SL1500_.jpg",
+   "chapterSlug": "last-round-arthurs-kuzu-arthur-to-gedou-merlin-volume-5-chapter-9-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 9 Tamat",
+   "releasedAtRaw": "2025-04-13T08:24:36Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "joou-heika-no-isekai-senryaku",
+   "novelTitle": "Joou Heika no Isekai Senryaku",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Her-Majestys-Swarm.jpg",
+   "chapterSlug": "joou-heika-no-isekai-senryaku-volume-4-chapter-19-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 19 Tamat",
+   "releasedAtRaw": "2025-04-13T05:11:13Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "gosicks",
+   "novelTitle": "GosickS",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/108087l.jpg",
+   "chapterSlug": "gosicks-volume-4-chapter-6-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 6 Tamat",
+   "releasedAtRaw": "2025-04-13T03:21:55Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "gosick",
+   "novelTitle": "Gosick",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/image001-16.jpg",
+   "chapterSlug": "gosick-volume-9-chapter-4-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 4 Tamat",
+   "releasedAtRaw": "2025-04-12T07:26:22Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "zero-kara-hajimeru-mahou-no-sho",
+   "novelTitle": "Zero Kara Hajimeru Mahou no Sho",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/Zero-Kara-Hajimeru-Mahou-no-Sho.jpg",
+   "chapterSlug": "zero-kara-hajimeru-mahou-no-sho-volume-11-chapter-6-bahasa-indonesia",
+   "chapterTitle": "Chapter 6",
+   "releasedAtRaw": "2025-04-12T03:46:26Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "boku-wa-yappari-kizukanai",
+   "novelTitle": "Boku wa Yappari Kizukanai",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/I-Really-Dont-Notice.jpg",
+   "chapterSlug": "boku-wa-yappari-kizukanai-volume-6-chapter-9-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 9 Tamat",
+   "releasedAtRaw": "2025-04-06T14:22:49Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "mysterious-job-called-oda-nobunaga",
+   "novelTitle": "Oda Nobunaga to Iu Nazo no Shokugyo ga Mahou Kenshi yori Cheat Dattanode, Oukoku wo Tsukuru Koto ni Shimashita",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/image001-15.jpg",
+   "chapterSlug": "mysterious-job-called-oda-nobunaga-volume-3-chapter-16-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 16 Tamat",
+   "releasedAtRaw": "2025-04-06T13:32:01Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "densetsu-no-yuusha-no-densetsu",
+   "novelTitle": "Densetsu no Yuusha no Densetsu",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/04/denyuuden_v1a.jpg",
+   "chapterSlug": "densetsu-no-yuusha-no-densetsu-volume-11-chapter-5-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 5 Tamat",
+   "releasedAtRaw": "2025-04-05T10:05:33Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "jinrou-e-no-tensei-maou-no-fukukan",
+   "novelTitle": "Jinrou e no Tensei, Maou no Fukukan",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/02/Reincarnated-into-a-Werewolf-the-Demon-Lord-Servants.jpg",
+   "chapterSlug": "jinrou-e-no-tensei-maou-no-fukukan-volume-16-chapter-4-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 4 Tamat",
+   "releasedAtRaw": "2025-02-25T12:24:18Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "koukyuu-no-karasu",
+   "novelTitle": "Koukyuu no Karasu",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/02/image001-13.jpg",
+   "chapterSlug": "koukyuu-no-karasu-volume-7-chapter-3-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 3 Tamat",
+   "releasedAtRaw": "2025-02-25T05:49:24Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "honzuki-no-gekokujou",
+   "novelTitle": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/02/image001-12.jpg",
+   "chapterSlug": "honzuki-no-gekokujou-volume-33-6-short-story-2-chapter-20-bahasa-indonesia",
+   "chapterTitle": ".6 Short Story 2 Chapter 20",
+   "releasedAtRaw": "2025-02-24T22:45:55Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "tsundere-akuyaku-reijou-liselotte",
+   "novelTitle": "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endo-kun to Kaisetsu no Kobayashi-san",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/02/image001-11.jpg",
+   "chapterSlug": "tsundere-akuyaku-reijou-liselotte-volume-3-chapter-9-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 9 Tamat",
+   "releasedAtRaw": "2025-02-23T00:35:51Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "tottemo-kawaii-watashi-to-tsukiatteyo",
+   "novelTitle": "Tottemo kawaii watashi to tsukiatteyo!",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/02/Date-This-Super-Cute-Me.jpeg",
+   "chapterSlug": "tottemo-kawaii-watashi-to-tsukiatteyo-volume-ss-2-chapter-20-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 20 Tamat",
+   "releasedAtRaw": "2025-02-23T00:10:26Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "hige-wo-soru-soshite-joshikousei-wo-hirou",
+   "novelTitle": "Hige wo Soru. Soshite Joshikousei wo Hirou.",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/02/image001-10.jpg",
+   "chapterSlug": "hige-wo-soru-soshite-joshikousei-wo-hirou-volume-5-chapter-15-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 15 Tamat",
+   "releasedAtRaw": "2025-02-22T04:54:14Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "arifureta-shokugyou-de-sekai-saikyou",
+   "novelTitle": "Arifureta Shokugyou de Sekai Saikyou",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2024/12/coveeer.jpg",
+   "chapterSlug": "arifureta-shokugyou-de-sekai-saikyou-volume-13-chapter-10-tamat-bahasa-indonesia",
+   "chapterTitle": "Chapter 10 Tamat",
+   "releasedAtRaw": "2025-02-22T04:16:01Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "ousama-no-propose",
+   "novelTitle": "Ousama no Propose",
+   "coverImage": "https://litenovel.id/wp-content/uploads/2025/02/image001-9.jpg",
+   "chapterSlug": "ousama-no-propose-volume-5-chapter-7-bahasa-indonesia",
+   "chapterTitle": "Chapter 7",
+   "releasedAtRaw": "2025-02-22T00:31:36Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "abandoned-bastard-of-the-royal-family",
+   "novelTitle": "Abandoned Bastard of the Royal Family",
+   "coverImage": "",
+   "chapterSlug": "abandoned-bastard-of-the-royal-family-extra-stories-chapter-8-bahasa-indonesia",
+   "chapterTitle": "Chapter 8",
+   "releasedAtRaw": "2023-06-09T08:40:38Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "a-new-life-with-an-elf-wife",
+   "novelTitle": "A New Life with an Elf Wife!",
+   "coverImage": "",
+   "chapterSlug": "a-new-life-with-an-elf-wife-afterword-bahasa-indonesia",
+   "chapterTitle": "Afterword",
+   "releasedAtRaw": "2022-07-13T11:42:18Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "beautiful-and-rich-girlfriend",
+   "novelTitle": "When I Said, “I Want a Beautiful and Rich Girlfriend,” a Girl with Circumstances Showed Up",
+   "coverImage": "",
+   "chapterSlug": "when-i-said-i-want-a-beautiful-and-rich-girlfriend-a-girl-with-circumstances-showed-up-afterword-bahasa-indonesia",
+   "chapterTitle": "Afterword",
+   "releasedAtRaw": "2022-06-08T10:52:08Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "beautiful-gyaru",
+   "novelTitle": "That Time I’ve Seen Through a Beautiful Gyaru’s Punishment Game Confession, I Forgave Her but She Started to Get Closer",
+   "coverImage": "",
+   "chapterSlug": "beautiful-gyaru-volume-2-story-of-how-we-met-in-the-bath-bahasa-indonesia",
+   "chapterTitle": "Story of How We Met in the Bath",
+   "releasedAtRaw": "2022-04-20T22:27:29Z",
+   "source": "litenovel"
+  },
+  {
+   "novelSlug": "100-things-i-dont-know-about-my-senior",
+   "novelTitle": "100 Things I Don’t Know About My Senior",
+   "coverImage": "",
+   "chapterSlug": "100-things-i-dont-know-about-my-senior-chapter-104-bahasa-indonesia",
+   "chapterTitle": "Chapter 104",
+   "releasedAtRaw": "2020-08-23T07:17:25Z",
+   "source": "litenovel"
   }
  ]
 }

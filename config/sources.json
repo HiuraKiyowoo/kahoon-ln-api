@@ -12,6 +12,18 @@
       "leaderboard": "data/leaderboard.json",
       "chapterPage": "https://archtranslation.com/novel/{slug}/chapter/{chapterSlug}",
       "chapterFetch": "rsc"
+    },
+    {
+      "id": "litenovel",
+      "name": "LiteNovel",
+      "baseUrl": "https://litenovel.id",
+      "enabled": true,
+      "catalog": "data/catalog.json",
+      "volumesPattern": "data/volumes/{slug}.json",
+      "latest": "data/latest.json",
+      "chapterApi": "https://litenovel.id/wp-json/wp/v2/posts?slug={chapterSlug}",
+      "chapterPage": "https://litenovel.id/{chapterSlug}/",
+      "chapterFetch": "wp-rest"
     }
   ]
 }
