@@ -17,8 +17,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "17.361",
-   "rawViews": 17361,
+   "views": "19.027",
+   "rawViews": 19027,
    "period": "weekly"
   },
   {
@@ -39,8 +39,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "9.939",
-   "rawViews": 9939,
+   "views": "11.244",
+   "rawViews": 11244,
    "period": "weekly"
   },
   {
@@ -57,8 +57,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "9.547",
-   "rawViews": 9547,
+   "views": "10.801",
+   "rawViews": 10801,
    "period": "weekly"
   },
   {
@@ -79,8 +79,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "9.135",
-   "rawViews": 9135,
+   "views": "9.896",
+   "rawViews": 9896,
    "period": "weekly"
   },
   {
@@ -99,8 +99,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "7.130",
-   "rawViews": 7130,
+   "views": "7.813",
+   "rawViews": 7813,
    "period": "weekly"
   },
   {
@@ -118,8 +118,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "6.179",
-   "rawViews": 6179,
+   "views": "7.025",
+   "rawViews": 7025,
    "period": "weekly"
   },
   {
@@ -140,8 +140,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "4.399",
-   "rawViews": 4399,
+   "views": "4.908",
+   "rawViews": 4908,
    "period": "weekly"
   },
   {
@@ -160,8 +160,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "2.927",
-   "rawViews": 2927,
+   "views": "3.387",
+   "rawViews": 3387,
    "period": "weekly"
   },
   {
@@ -178,28 +178,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "2.795",
-   "rawViews": 2795,
-   "period": "weekly"
-  },
-  {
-   "id": "5675",
-   "slug": "shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere",
-   "title": "Shujinko-sama no Imouto ni Aisareteiru kedo, Shikkari Yandere",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere.webp?v=1790478694",
-   "genres": [
-    "Comedy",
-    "Harem",
-    "Romance",
-    "School Life",
-    "Slice Of Life",
-    "Yandere"
-   ],
-   "isAdult": false,
-   "status": "Ongoing",
-   "rating": 5,
-   "views": "2.229",
-   "rawViews": 2229,
+   "views": "2.983",
+   "rawViews": 2983,
    "period": "weekly"
   },
   {
@@ -222,8 +202,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 0,
-   "views": "2.149",
-   "rawViews": 2149,
+   "views": "2.312",
+   "rawViews": 2312,
    "period": "weekly"
   },
   {
@@ -242,8 +222,28 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 3.6,
-   "views": "2.050",
-   "rawViews": 2050,
+   "views": "2.286",
+   "rawViews": 2286,
+   "period": "weekly"
+  },
+  {
+   "id": "5675",
+   "slug": "shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere",
+   "title": "Shujinko-sama no Imouto ni Aisareteiru kedo, Shikkari Yandere",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shujinko-sama-no-imouto-ni-aisareteiru-kedo-shikkari-yandere.webp?v=1790478694",
+   "genres": [
+    "Comedy",
+    "Harem",
+    "Romance",
+    "School Life",
+    "Slice Of Life",
+    "Yandere"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "2.269",
+   "rawViews": 2269,
    "period": "weekly"
   }
  ],
@@ -266,8 +266,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "42.106",
-   "rawViews": 42106,
+   "views": "42.868",
+   "rawViews": 42868,
    "period": "monthly"
   },
   {
@@ -284,8 +284,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "38.735",
-   "rawViews": 38735,
+   "views": "39.989",
+   "rawViews": 39989,
    "period": "monthly"
   },
   {
@@ -306,8 +306,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "34.900",
-   "rawViews": 34900,
+   "views": "36.205",
+   "rawViews": 36205,
    "period": "monthly"
   },
   {
@@ -326,8 +326,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "26.245",
-   "rawViews": 26245,
+   "views": "27.911",
+   "rawViews": 27911,
    "period": "monthly"
   },
   {
@@ -345,8 +345,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "19.825",
-   "rawViews": 19825,
+   "views": "20.671",
+   "rawViews": 20671,
    "period": "monthly"
   },
   {
@@ -365,8 +365,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "18.090",
-   "rawViews": 18090,
+   "views": "18.773",
+   "rawViews": 18773,
    "period": "monthly"
   },
   {
@@ -387,8 +387,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "14.834",
-   "rawViews": 14834,
+   "views": "15.343",
+   "rawViews": 15343,
    "period": "monthly"
   },
   {
@@ -405,8 +405,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "10.992",
-   "rawViews": 10992,
+   "views": "11.180",
+   "rawViews": 11180,
    "period": "monthly"
   },
   {
@@ -421,8 +421,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "10.930",
-   "rawViews": 10930,
+   "views": "11.139",
+   "rawViews": 11139,
    "period": "monthly"
   },
   {
@@ -441,8 +441,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "10.561",
-   "rawViews": 10561,
+   "views": "11.021",
+   "rawViews": 11021,
    "period": "monthly"
   },
   {
@@ -460,8 +460,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "8.928",
-   "rawViews": 8928,
+   "views": "9.063",
+   "rawViews": 9063,
    "period": "monthly"
   },
   {
@@ -481,8 +481,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "8.753",
-   "rawViews": 8753,
+   "views": "8.993",
+   "rawViews": 8993,
    "period": "monthly"
   }
  ]
