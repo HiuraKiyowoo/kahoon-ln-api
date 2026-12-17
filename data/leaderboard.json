@@ -17,8 +17,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "15.593",
-   "rawViews": 15593,
+   "views": "17.361",
+   "rawViews": 17361,
    "period": "weekly"
   },
   {
@@ -39,8 +39,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "8.875",
-   "rawViews": 8875,
+   "views": "9.939",
+   "rawViews": 9939,
    "period": "weekly"
   },
   {
@@ -57,8 +57,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "8.714",
-   "rawViews": 8714,
+   "views": "9.547",
+   "rawViews": 9547,
    "period": "weekly"
   },
   {
@@ -79,8 +79,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "8.328",
-   "rawViews": 8328,
+   "views": "9.135",
+   "rawViews": 9135,
    "period": "weekly"
   },
   {
@@ -99,8 +99,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "6.523",
-   "rawViews": 6523,
+   "views": "7.130",
+   "rawViews": 7130,
    "period": "weekly"
   },
   {
@@ -118,8 +118,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "5.731",
-   "rawViews": 5731,
+   "views": "6.179",
+   "rawViews": 6179,
    "period": "weekly"
   },
   {
@@ -140,26 +140,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "4.080",
-   "rawViews": 4080,
-   "period": "weekly"
-  },
-  {
-   "id": "12400",
-   "slug": "30-years-have-passed-since-the-prologue",
-   "title": "30 Years Have Passed Since The Prologue",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_30-years-have-passed-since-the-prologue.webp?v=1793852320",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy",
-    "School Life"
-   ],
-   "isAdult": false,
-   "status": "Completed",
-   "rating": 5,
-   "views": "2.704",
-   "rawViews": 2704,
+   "views": "4.399",
+   "rawViews": 4399,
    "period": "weekly"
   },
   {
@@ -178,8 +160,26 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "2.609",
-   "rawViews": 2609,
+   "views": "2.927",
+   "rawViews": 2927,
+   "period": "weekly"
+  },
+  {
+   "id": "12400",
+   "slug": "30-years-have-passed-since-the-prologue",
+   "title": "30 Years Have Passed Since The Prologue",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_30-years-have-passed-since-the-prologue.webp?v=1793852320",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "School Life"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "2.795",
+   "rawViews": 2795,
    "period": "weekly"
   },
   {
@@ -198,8 +198,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "1.972",
-   "rawViews": 1972,
+   "views": "2.229",
+   "rawViews": 2229,
    "period": "weekly"
   },
   {
@@ -222,24 +222,28 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 0,
-   "views": "1.960",
-   "rawViews": 1960,
+   "views": "2.149",
+   "rawViews": 2149,
    "period": "weekly"
   },
   {
-   "id": "1903",
-   "slug": "shuu-ni-ichido-kurasumeito-wo-kau-hanashi",
-   "title": "Shuu ni Ichido Kurasumeito wo Kau Hanashi",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shuu-ni-ichido-kurasumeito-wo-kau-hanashi.jpg?v=1781011678",
+   "id": "13613",
+   "slug": "conquering-the-academy-with-a-sashimi-knife",
+   "title": "Conquering the Academy with a Sashimi Knife",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_conquering-the-academy-with-a-sashimi-knife.webp?v=1794451692",
    "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Harem",
     "Romance",
-    "Yuri"
+    "School Life"
    ],
    "isAdult": false,
    "status": "Ongoing",
-   "rating": 5,
-   "views": "1.889",
-   "rawViews": 1889,
+   "rating": 3.6,
+   "views": "2.050",
+   "rawViews": 2050,
    "period": "weekly"
   }
  ],
@@ -262,8 +266,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "41.299",
-   "rawViews": 41299,
+   "views": "42.106",
+   "rawViews": 42106,
    "period": "monthly"
   },
   {
@@ -280,8 +284,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "37.902",
-   "rawViews": 37902,
+   "views": "38.735",
+   "rawViews": 38735,
    "period": "monthly"
   },
   {
@@ -302,8 +306,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "33.836",
-   "rawViews": 33836,
+   "views": "34.900",
+   "rawViews": 34900,
    "period": "monthly"
   },
   {
@@ -322,8 +326,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "24.477",
-   "rawViews": 24477,
+   "views": "26.245",
+   "rawViews": 26245,
    "period": "monthly"
   },
   {
@@ -341,8 +345,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "19.377",
-   "rawViews": 19377,
+   "views": "19.825",
+   "rawViews": 19825,
    "period": "monthly"
   },
   {
@@ -361,8 +365,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "17.483",
-   "rawViews": 17483,
+   "views": "18.090",
+   "rawViews": 18090,
    "period": "monthly"
   },
   {
@@ -383,8 +387,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "14.515",
-   "rawViews": 14515,
+   "views": "14.834",
+   "rawViews": 14834,
    "period": "monthly"
   },
   {
@@ -401,8 +405,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "10.901",
-   "rawViews": 10901,
+   "views": "10.992",
+   "rawViews": 10992,
    "period": "monthly"
   },
   {
@@ -417,8 +421,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "10.798",
-   "rawViews": 10798,
+   "views": "10.930",
+   "rawViews": 10930,
    "period": "monthly"
   },
   {
@@ -437,8 +441,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "10.243",
-   "rawViews": 10243,
+   "views": "10.561",
+   "rawViews": 10561,
    "period": "monthly"
   },
   {
@@ -456,8 +460,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "8.666",
-   "rawViews": 8666,
+   "views": "8.928",
+   "rawViews": 8928,
    "period": "monthly"
   },
   {
@@ -477,8 +481,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "8.598",
-   "rawViews": 8598,
+   "views": "8.753",
+   "rawViews": 8753,
    "period": "monthly"
   }
  ]
