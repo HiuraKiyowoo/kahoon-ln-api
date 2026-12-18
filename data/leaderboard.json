@@ -17,8 +17,26 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "20.808",
-   "rawViews": 20808,
+   "views": "22.068",
+   "rawViews": 22068,
+   "period": "weekly"
+  },
+  {
+   "id": "4309",
+   "slug": "everyone-was-obsessed-with-me-after-i-became-the-youngest-princess-favourite",
+   "title": "Everyone Was Obsessed with Me After I Became The Youngest Princess Favourite",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/2026/09/youngest_princess_cover.webp?v=1794240886",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Reincarnation",
+    "Romance"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 4.6,
+   "views": "12.506",
+   "rawViews": 12506,
    "period": "weekly"
   },
   {
@@ -39,26 +57,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "11.978",
-   "rawViews": 11978,
-   "period": "weekly"
-  },
-  {
-   "id": "4309",
-   "slug": "everyone-was-obsessed-with-me-after-i-became-the-youngest-princess-favourite",
-   "title": "Everyone Was Obsessed with Me After I Became The Youngest Princess Favourite",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/2026/09/youngest_princess_cover.webp?v=1794240886",
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Reincarnation",
-    "Romance"
-   ],
-   "isAdult": false,
-   "status": "Completed",
-   "rating": 4.5,
-   "views": "11.608",
-   "rawViews": 11608,
+   "views": "12.410",
+   "rawViews": 12410,
    "period": "weekly"
   },
   {
@@ -79,8 +79,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "10.299",
-   "rawViews": 10299,
+   "views": "10.909",
+   "rawViews": 10909,
    "period": "weekly"
   },
   {
@@ -99,8 +99,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "8.186",
-   "rawViews": 8186,
+   "views": "8.491",
+   "rawViews": 8491,
    "period": "weekly"
   },
   {
@@ -118,8 +118,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "7.806",
-   "rawViews": 7806,
+   "views": "8.114",
+   "rawViews": 8114,
    "period": "weekly"
   },
   {
@@ -140,8 +140,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "5.249",
-   "rawViews": 5249,
+   "views": "6.214",
+   "rawViews": 6214,
    "period": "weekly"
   },
   {
@@ -160,8 +160,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "3.600",
-   "rawViews": 3600,
+   "views": "3.722",
+   "rawViews": 3722,
    "period": "weekly"
   },
   {
@@ -178,8 +178,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "3.098",
-   "rawViews": 3098,
+   "views": "3.627",
+   "rawViews": 3627,
    "period": "weekly"
   },
   {
@@ -198,32 +198,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 3.6,
-   "views": "2.447",
-   "rawViews": 2447,
-   "period": "weekly"
-  },
-  {
-   "id": "12145",
-   "slug": "ending-maker",
-   "title": "Ending Maker",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/2026/11/ending-maker-cover.webp?v=1793744230",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy",
-    "Martial Arts",
-    "Romance",
-    "School Life",
-    "Sci-fi",
-    "Shounen",
-    "Supernatural"
-   ],
-   "isAdult": false,
-   "status": "Completed",
-   "rating": 0,
-   "views": "2.426",
-   "rawViews": 2426,
+   "views": "2.694",
+   "rawViews": 2694,
    "period": "weekly"
   },
   {
@@ -238,8 +214,28 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "2.418",
-   "rawViews": 2418,
+   "views": "2.677",
+   "rawViews": 2677,
+   "period": "weekly"
+  },
+  {
+   "id": "4631",
+   "slug": "the-regressor-and-the-blind-saint",
+   "title": "The Regressor and the Blind Saint",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_the-regressor-and-the-blind-saint.jpg?v=1794849445",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Time Travel"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "2.569",
+   "rawViews": 2569,
    "period": "weekly"
   }
  ],
@@ -262,8 +258,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "43.270",
-   "rawViews": 43270,
+   "views": "43.880",
+   "rawViews": 43880,
    "period": "monthly"
   },
   {
@@ -279,9 +275,9 @@
    ],
    "isAdult": false,
    "status": "Completed",
-   "rating": 4.5,
-   "views": "40.796",
-   "rawViews": 40796,
+   "rating": 4.6,
+   "views": "41.694",
+   "rawViews": 41694,
    "period": "monthly"
   },
   {
@@ -302,8 +298,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "36.939",
-   "rawViews": 36939,
+   "views": "37.371",
+   "rawViews": 37371,
    "period": "monthly"
   },
   {
@@ -322,8 +318,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "29.692",
-   "rawViews": 29692,
+   "views": "30.952",
+   "rawViews": 30952,
    "period": "monthly"
   },
   {
@@ -341,8 +337,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "21.452",
-   "rawViews": 21452,
+   "views": "21.760",
+   "rawViews": 21760,
    "period": "monthly"
   },
   {
@@ -361,8 +357,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "19.146",
-   "rawViews": 19146,
+   "views": "19.451",
+   "rawViews": 19451,
    "period": "monthly"
   },
   {
@@ -383,24 +379,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "15.684",
-   "rawViews": 15684,
-   "period": "monthly"
-  },
-  {
-   "id": "1903",
-   "slug": "shuu-ni-ichido-kurasumeito-wo-kau-hanashi",
-   "title": "Shuu ni Ichido Kurasumeito wo Kau Hanashi",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shuu-ni-ichido-kurasumeito-wo-kau-hanashi.jpg?v=1781011678",
-   "genres": [
-    "Romance",
-    "Yuri"
-   ],
-   "isAdult": false,
-   "status": "Ongoing",
-   "rating": 5,
-   "views": "11.327",
-   "rawViews": 11327,
+   "views": "16.649",
+   "rawViews": 16649,
    "period": "monthly"
   },
   {
@@ -417,8 +397,24 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "11.295",
-   "rawViews": 11295,
+   "views": "11.824",
+   "rawViews": 11824,
+   "period": "monthly"
+  },
+  {
+   "id": "1903",
+   "slug": "shuu-ni-ichido-kurasumeito-wo-kau-hanashi",
+   "title": "Shuu ni Ichido Kurasumeito wo Kau Hanashi",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_shuu-ni-ichido-kurasumeito-wo-kau-hanashi.jpg?v=1781011678",
+   "genres": [
+    "Romance",
+    "Yuri"
+   ],
+   "isAdult": false,
+   "status": "Ongoing",
+   "rating": 5,
+   "views": "11.586",
+   "rawViews": 11586,
    "period": "monthly"
   },
   {
@@ -437,8 +433,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "11.234",
-   "rawViews": 11234,
+   "views": "11.356",
+   "rawViews": 11356,
    "period": "monthly"
   },
   {
@@ -456,8 +452,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "9.105",
-   "rawViews": 9105,
+   "views": "9.483",
+   "rawViews": 9483,
    "period": "monthly"
   },
   {
@@ -477,8 +473,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "9.095",
-   "rawViews": 9095,
+   "views": "9.218",
+   "rawViews": 9218,
    "period": "monthly"
   }
  ]
