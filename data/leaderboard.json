@@ -17,8 +17,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "24.712",
-   "rawViews": 24712,
+   "views": "26.714",
+   "rawViews": 26714,
    "period": "weekly"
   },
   {
@@ -39,8 +39,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "14.534",
-   "rawViews": 14534,
+   "views": "15.730",
+   "rawViews": 15730,
    "period": "weekly"
   },
   {
@@ -57,8 +57,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.6,
-   "views": "14.246",
-   "rawViews": 14246,
+   "views": "15.180",
+   "rawViews": 15180,
    "period": "weekly"
   },
   {
@@ -79,8 +79,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "13.024",
-   "rawViews": 13024,
+   "views": "14.189",
+   "rawViews": 14189,
    "period": "weekly"
   },
   {
@@ -99,8 +99,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "9.381",
-   "rawViews": 9381,
+   "views": "10.896",
+   "rawViews": 10896,
    "period": "weekly"
   },
   {
@@ -118,8 +118,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "9.209",
-   "rawViews": 9209,
+   "views": "10.159",
+   "rawViews": 10159,
    "period": "weekly"
   },
   {
@@ -140,8 +140,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "7.125",
-   "rawViews": 7125,
+   "views": "7.619",
+   "rawViews": 7619,
    "period": "weekly"
   },
   {
@@ -160,8 +160,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "4.448",
-   "rawViews": 4448,
+   "views": "4.783",
+   "rawViews": 4783,
    "period": "weekly"
   },
   {
@@ -178,8 +178,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "3.923",
-   "rawViews": 3923,
+   "views": "4.153",
+   "rawViews": 4153,
    "period": "weekly"
   },
   {
@@ -198,8 +198,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 3.6,
-   "views": "3.321",
-   "rawViews": 3321,
+   "views": "3.623",
+   "rawViews": 3623,
    "period": "weekly"
   },
   {
@@ -218,8 +218,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "3.123",
-   "rawViews": 3123,
+   "views": "3.415",
+   "rawViews": 3415,
    "period": "weekly"
   },
   {
@@ -242,8 +242,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 0,
-   "views": "3.027",
-   "rawViews": 3027,
+   "views": "3.249",
+   "rawViews": 3249,
    "period": "weekly"
   }
  ],
@@ -266,8 +266,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "45.995",
-   "rawViews": 45995,
+   "views": "47.160",
+   "rawViews": 47160,
    "period": "monthly"
   },
   {
@@ -284,8 +284,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.6,
-   "views": "43.434",
-   "rawViews": 43434,
+   "views": "44.368",
+   "rawViews": 44368,
    "period": "monthly"
   },
   {
@@ -306,8 +306,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "39.495",
-   "rawViews": 39495,
+   "views": "40.691",
+   "rawViews": 40691,
    "period": "monthly"
   },
   {
@@ -326,8 +326,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "33.596",
-   "rawViews": 33596,
+   "views": "35.598",
+   "rawViews": 35598,
    "period": "monthly"
   },
   {
@@ -345,8 +345,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "22.855",
-   "rawViews": 22855,
+   "views": "23.805",
+   "rawViews": 23805,
    "period": "monthly"
   },
   {
@@ -365,8 +365,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "20.341",
-   "rawViews": 20341,
+   "views": "21.856",
+   "rawViews": 21856,
    "period": "monthly"
   },
   {
@@ -387,26 +387,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "17.560",
-   "rawViews": 17560,
-   "period": "monthly"
-  },
-  {
-   "id": "12400",
-   "slug": "30-years-have-passed-since-the-prologue",
-   "title": "30 Years Have Passed Since The Prologue",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_30-years-have-passed-since-the-prologue.webp?v=1793852320",
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy",
-    "School Life"
-   ],
-   "isAdult": false,
-   "status": "Completed",
-   "rating": 5,
-   "views": "12.120",
-   "rawViews": 12120,
+   "views": "18.054",
+   "rawViews": 18054,
    "period": "monthly"
   },
   {
@@ -425,8 +407,26 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "12.082",
-   "rawViews": 12082,
+   "views": "12.417",
+   "rawViews": 12417,
+   "period": "monthly"
+  },
+  {
+   "id": "12400",
+   "slug": "30-years-have-passed-since-the-prologue",
+   "title": "30 Years Have Passed Since The Prologue",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_30-years-have-passed-since-the-prologue.webp?v=1793852320",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "School Life"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "12.350",
+   "rawViews": 12350,
    "period": "monthly"
   },
   {
@@ -441,8 +441,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "11.798",
-   "rawViews": 11798,
+   "views": "12.037",
+   "rawViews": 12037,
    "period": "monthly"
   },
   {
@@ -462,8 +462,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "9.714",
-   "rawViews": 9714,
+   "views": "9.896",
+   "rawViews": 9896,
    "period": "monthly"
   },
   {
@@ -481,8 +481,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "9.619",
-   "rawViews": 9619,
+   "views": "9.671",
+   "rawViews": 9671,
    "period": "monthly"
   }
  ]
