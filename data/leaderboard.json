@@ -17,8 +17,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "32.496",
-   "rawViews": 32496,
+   "views": "33.907",
+   "rawViews": 33907,
    "period": "weekly"
   },
   {
@@ -39,8 +39,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "18.500",
-   "rawViews": 18500,
+   "views": "19.224",
+   "rawViews": 19224,
    "period": "weekly"
   },
   {
@@ -57,8 +57,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.6,
-   "views": "16.709",
-   "rawViews": 16709,
+   "views": "17.037",
+   "rawViews": 17037,
    "period": "weekly"
   },
   {
@@ -79,8 +79,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "16.268",
-   "rawViews": 16268,
+   "views": "16.722",
+   "rawViews": 16722,
    "period": "weekly"
   },
   {
@@ -99,8 +99,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "14.911",
-   "rawViews": 14911,
+   "views": "15.678",
+   "rawViews": 15678,
    "period": "weekly"
   },
   {
@@ -118,8 +118,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "11.403",
-   "rawViews": 11403,
+   "views": "11.822",
+   "rawViews": 11822,
    "period": "weekly"
   },
   {
@@ -140,8 +140,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "10.021",
-   "rawViews": 10021,
+   "views": "10.955",
+   "rawViews": 10955,
    "period": "weekly"
   },
   {
@@ -160,8 +160,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "5.490",
-   "rawViews": 5490,
+   "views": "5.637",
+   "rawViews": 5637,
    "period": "weekly"
   },
   {
@@ -178,28 +178,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "4.637",
-   "rawViews": 4637,
-   "period": "weekly"
-  },
-  {
-   "id": "4631",
-   "slug": "the-regressor-and-the-blind-saint",
-   "title": "The Regressor and the Blind Saint",
-   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_the-regressor-and-the-blind-saint.jpg?v=1794849445",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy",
-    "Romance",
-    "Time Travel"
-   ],
-   "isAdult": false,
-   "status": "Completed",
-   "rating": 5,
-   "views": "4.364",
-   "rawViews": 4364,
+   "views": "4.750",
+   "rawViews": 4750,
    "period": "weekly"
   },
   {
@@ -218,8 +198,28 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 3.6,
-   "views": "4.211",
-   "rawViews": 4211,
+   "views": "4.479",
+   "rawViews": 4479,
+   "period": "weekly"
+  },
+  {
+   "id": "4631",
+   "slug": "the-regressor-and-the-blind-saint",
+   "title": "The Regressor and the Blind Saint",
+   "coverImage": "https://archtranslation.com/wp-content/uploads/covers/cover_the-regressor-and-the-blind-saint.jpg?v=1794849445",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Romance",
+    "Time Travel"
+   ],
+   "isAdult": false,
+   "status": "Completed",
+   "rating": 5,
+   "views": "4.443",
+   "rawViews": 4443,
    "period": "weekly"
   },
   {
@@ -242,8 +242,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 0,
-   "views": "3.813",
-   "rawViews": 3813,
+   "views": "4.112",
+   "rawViews": 4112,
    "period": "weekly"
   }
  ],
@@ -266,8 +266,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 4.5,
-   "views": "49.239",
-   "rawViews": 49239,
+   "views": "49.693",
+   "rawViews": 49693,
    "period": "monthly"
   },
   {
@@ -284,8 +284,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.6,
-   "views": "45.897",
-   "rawViews": 45897,
+   "views": "46.225",
+   "rawViews": 46225,
    "period": "monthly"
   },
   {
@@ -306,8 +306,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "43.461",
-   "rawViews": 43461,
+   "views": "44.185",
+   "rawViews": 44185,
    "period": "monthly"
   },
   {
@@ -326,8 +326,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "41.380",
-   "rawViews": 41380,
+   "views": "42.791",
+   "rawViews": 42791,
    "period": "monthly"
   },
   {
@@ -346,8 +346,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "25.871",
-   "rawViews": 25871,
+   "views": "26.638",
+   "rawViews": 26638,
    "period": "monthly"
   },
   {
@@ -365,8 +365,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "25.049",
-   "rawViews": 25049,
+   "views": "25.468",
+   "rawViews": 25468,
    "period": "monthly"
   },
   {
@@ -387,8 +387,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "20.457",
-   "rawViews": 20457,
+   "views": "21.390",
+   "rawViews": 21390,
    "period": "monthly"
   },
   {
@@ -407,8 +407,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "13.124",
-   "rawViews": 13124,
+   "views": "13.271",
+   "rawViews": 13271,
    "period": "monthly"
   },
   {
@@ -425,8 +425,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "12.834",
-   "rawViews": 12834,
+   "views": "12.947",
+   "rawViews": 12947,
    "period": "monthly"
   },
   {
@@ -441,8 +441,8 @@
    "isAdult": false,
    "status": "Ongoing",
    "rating": 5,
-   "views": "12.404",
-   "rawViews": 12404,
+   "views": "12.574",
+   "rawViews": 12574,
    "period": "monthly"
   },
   {
@@ -462,8 +462,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 4.5,
-   "views": "10.292",
-   "rawViews": 10292,
+   "views": "10.414",
+   "rawViews": 10414,
    "period": "monthly"
   },
   {
@@ -481,8 +481,8 @@
    "isAdult": false,
    "status": "Completed",
    "rating": 5,
-   "views": "9.877",
-   "rawViews": 9877,
+   "views": "9.922",
+   "rawViews": 9922,
    "period": "monthly"
   }
  ]
