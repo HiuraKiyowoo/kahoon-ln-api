@@ -30,6 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
+COVERS_FILE = ROOT / "config" / "covers.json"
 
 ARCH_BASE = "https://archtranslation.com"
 LIT_BASE = "https://litenovel.id"
@@ -116,6 +117,42 @@ def title_key(title):
     t = unicodedata.normalize("NFKD", title or "")
     t = "".join(c for c in t if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]+", "", t.casefold())
+
+
+def load_volume_covers():
+    """Peta slug -> {nomor volume: url cover} dari config/covers.json (sumber: cyanodex)."""
+    if not COVERS_FILE.exists():
+        return {}
+    try:
+        data = json.loads(COVERS_FILE.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"  ! covers: gagal baca {COVERS_FILE}: {e}", file=sys.stderr)
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def volume_number(vol):
+    m = re.search(r"(\d+)", vol.get("volumeName") or "")
+    if m:
+        return int(m.group(1))
+    vi = vol.get("volumeIndex")
+    if isinstance(vi, int) and vi > 0:
+        return vi
+    return None
+
+
+def apply_volume_covers(book, cover_map):
+    entry = cover_map.get(book.get("slug") or "") or {}
+    covers = entry.get("covers") or {}
+    if not covers:
+        return
+    for vol in book.get("volumes") or []:
+        num = volume_number(vol)
+        if num is None:
+            continue
+        url = covers.get(str(num))
+        if url:
+            vol["coverUrl"] = url
 
 
 def write_json(path, obj, indent=None):
@@ -599,6 +636,7 @@ def main():
     if args.slug:
         # mode tes satu slug: tulis volume saja, jangan sentuh katalog gabungan
         if args.slug in arch_vol_map:
+            apply_volume_covers(arch_vol_map[args.slug], load_volume_covers())
             write_json(out_dir / "volumes" / f"{args.slug}.json", arch_vol_map[args.slug])
             print("tulis volume", args.slug)
         return
@@ -640,11 +678,13 @@ def main():
         if vols_dir.exists():
             shutil.rmtree(vols_dir)
 
+    cover_map = load_volume_covers()
     written = 0
     for n in primaries:
         slug = n["slug"]
         vol = arch_vol_map.get(slug) if n["source"] == "archtranslation" else lit_vol_map.get(slug)
         if vol:
+            apply_volume_covers(vol, cover_map)
             write_json(out_dir / "volumes" / f"{slug}.json", vol)
             written += 1
     print(f"volumes: {written} file")
